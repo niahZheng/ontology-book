@@ -1,70 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="760" viewBox="0 0 960 760" role="img" aria-labelledby="completion-dates-title completion-dates-desc">
-<title id="completion-dates-title">林工和档案员说的完成日期不是同一件事</title>
-<desc id="completion-dates-desc">林工说的是 9 月 20 日的验收决定，档案员说的是 9 月 25 日的档案收件。中间还有 9 月 23 日的报告签署。同一格完成日期交给交付部或投标部时，要看的日期不同。</desc>
-<rect width="960" height="760" fill="#ffffff"/>
-<g font-family="Hiragino Sans GB, Heiti SC, Noto Sans CJK SC, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="640" viewBox="0 0 1080 640" role="img" aria-labelledby="rel-title rel-desc">
+<title id="rel-title">同一个完成日期，分别连到验收决定、报告签署和档案收件</title>
+<desc id="rel-desc">林工说的是 9 月 20 日的验收决定，档案员说的是 9 月 25 日的档案收件。三份记录分别记下这三件事。交付部关心验收决定，投标部关心档案收件，小周列备选材料要看签署件。</desc>
+<defs>
+  <marker id="tip" markerWidth="12" markerHeight="12" refX="11" refY="6" markerUnits="userSpaceOnUse" orient="auto">
+    <path d="M0 0 L12 6 L0 12 Z" fill="#476c62"/>
+  </marker>
+  <marker id="tip-warn" markerWidth="12" markerHeight="12" refX="11" refY="6" markerUnits="userSpaceOnUse" orient="auto">
+    <path d="M0 0 L12 6 L0 12 Z" fill="#9a3412"/>
+  </marker>
+</defs>
+<rect width="1080" height="640" fill="#ffffff"/>
+<g font-family="Hiragino Sans GB, Heiti SC, Noto Sans CJK SC, sans-serif" text-anchor="middle">
 
-<text x="24" y="36" fill="#9a3412" font-size="22" font-weight="700">看起来对不上：两个人说的“完成”，不是同一件事</text>
+  <rect x="420" y="16" width="240" height="60" rx="8" fill="#fff7f2" stroke="#c2410c" stroke-width="2"/>
+  <text x="540" y="55" fill="#9a3412" font-size="26" font-weight="700">完成日期？</text>
 
-<rect x="24" y="54" width="440" height="118" rx="6" fill="#fff7f2" stroke="#c2410c" stroke-width="1.5"/>
-<text x="44" y="84" fill="#9a3412" font-size="20" font-weight="700">林工（林浩然，交付部）</text>
-<text x="44" y="116" fill="#203b39" font-size="20">“二十号就过了。那天我在场。”</text>
-<text x="44" y="148" fill="#3e4c59" font-size="18">说的是 9 月 20 日的验收决定</text>
+  <path d="M468 76 L128 150" fill="none" stroke="#9a3412" stroke-width="2.4" marker-end="url(#tip-warn)"/>
+  <path d="M612 76 L952 150" fill="none" stroke="#9a3412" stroke-width="2.4" marker-end="url(#tip-warn)"/>
+  <text x="250" y="104" fill="#9a3412" font-size="18">问到</text>
+  <text x="830" y="104" fill="#9a3412" font-size="18">问到</text>
 
-<rect x="496" y="54" width="440" height="118" rx="6" fill="#fff7f2" stroke="#c2410c" stroke-width="1.5"/>
-<text x="516" y="84" fill="#9a3412" font-size="20" font-weight="700">档案员</text>
-<text x="516" y="116" fill="#203b39" font-size="18">“二十号我可没这份报告。照登记簿填，得填二十五号。”</text>
-<text x="516" y="148" fill="#3e4c59" font-size="18">说的是 9 月 25 日的档案收件</text>
+  <rect x="28" y="156" width="168" height="66" rx="8" fill="#ffffff" stroke="#447269" stroke-width="2"/>
+  <text x="112" y="197" fill="#193b34" font-size="26" font-weight="700">林工</text>
 
-<text x="24" y="206" fill="#203b39" font-size="20" font-weight="700">三份记录，三个日期。先别请谁改口，两句话可以同时成立。</text>
+  <rect x="884" y="156" width="168" height="66" rx="8" fill="#ffffff" stroke="#447269" stroke-width="2"/>
+  <text x="968" y="197" fill="#193b34" font-size="26" font-weight="700">档案员</text>
 
-<rect x="24" y="226" width="280" height="196" rx="6" fill="#e8f1f8" stroke="#1d4e89" stroke-width="1.5"/>
-<text x="44" y="258" fill="#1d4e89" font-size="22" font-weight="700">9 月 20 日</text>
-<text x="44" y="288" fill="#203b39" font-size="18" font-weight="700">验收会议纪要 EV-E</text>
-<text x="44" y="320" fill="#243b53" font-size="17">验收组同意范围整体通过。</text>
-<text x="44" y="348" fill="#243b53" font-size="17">正式签署页由双方另行确认。</text>
-<text x="44" y="376" fill="#243b53" font-size="17">当天只有交付组能看见。</text>
-<text x="44" y="404" fill="#1d4e89" font-size="17" font-weight="700">林工说的是这一天</text>
+  <rect x="241" y="148" width="168" height="52" rx="8" fill="#f7f9f8" stroke="#94aca4" stroke-width="1.6"/>
+  <text x="325" y="181" fill="#263e38" font-size="21" font-weight="700">纪要 EV-E</text>
 
-<path d="M304 324 H328" fill="none" stroke="#617b78" stroke-width="2.5"/>
-<path d="M336 324 l-12 -6 v12 z" fill="#617b78"/>
+  <rect x="466" y="148" width="168" height="52" rx="8" fill="#f7f9f8" stroke="#94aca4" stroke-width="1.6"/>
+  <text x="550" y="181" fill="#263e38" font-size="21" font-weight="700">报告 YS-E</text>
 
-<rect x="340" y="226" width="280" height="196" rx="6" fill="#eef6ea" stroke="#276749" stroke-width="1.5"/>
-<text x="360" y="258" fill="#276749" font-size="22" font-weight="700">9 月 23 日</text>
-<text x="360" y="288" fill="#203b39" font-size="18" font-weight="700">最终验收报告 YS-E</text>
-<text x="360" y="320" fill="#243b53" font-size="17">工作于 9 月 20 日最终验收通过。</text>
-<text x="360" y="348" fill="#243b53" font-size="17">9 月 23 日完成签署。</text>
-<text x="360" y="376" fill="#243b53" font-size="17">这是客户签署的报告。</text>
-<text x="360" y="404" fill="#276749" font-size="17" font-weight="700">签署和会上通过不是同一天</text>
+  <rect x="691" y="148" width="168" height="52" rx="8" fill="#f7f9f8" stroke="#94aca4" stroke-width="1.6"/>
+  <text x="775" y="181" fill="#263e38" font-size="21" font-weight="700">登记 GD-E</text>
 
-<path d="M620 324 H644" fill="none" stroke="#617b78" stroke-width="2.5"/>
-<path d="M652 324 l-12 -6 v12 z" fill="#617b78"/>
+  <rect x="230" y="286" width="190" height="84" rx="8" fill="#e6f1ec" stroke="#447269" stroke-width="2"/>
+  <text x="325" y="322" fill="#116152" font-size="24" font-weight="700">验收决定</text>
+  <text x="325" y="352" fill="#193b34" font-size="20">9 月 20 日</text>
 
-<rect x="656" y="226" width="280" height="196" rx="6" fill="#f4eef8" stroke="#6b3fa0" stroke-width="1.5"/>
-<text x="676" y="258" fill="#6b3fa0" font-size="22" font-weight="700">9 月 25 日</text>
-<text x="676" y="288" fill="#203b39" font-size="18" font-weight="700">归档登记 GD-E</text>
-<text x="676" y="320" fill="#243b53" font-size="17">归档 HT-E、BC-E、YS-E、QD-E。</text>
-<text x="676" y="348" fill="#243b53" font-size="17">核准报告签署版 1。</text>
-<text x="676" y="376" fill="#243b53" font-size="17">档案员仅确认收件与版本。</text>
-<text x="676" y="404" fill="#6b3fa0" font-size="17" font-weight="700">档案员说的是这一天</text>
+  <rect x="455" y="286" width="190" height="84" rx="8" fill="#e6f1ec" stroke="#447269" stroke-width="2"/>
+  <text x="550" y="322" fill="#116152" font-size="24" font-weight="700">报告签署</text>
+  <text x="550" y="352" fill="#193b34" font-size="20">9 月 23 日</text>
 
-<text x="24" y="456" fill="#52606d" font-size="17">假设报告一直放在林工手边，不曾离开：报告签署和档案收件仍然是两件事。</text>
+  <rect x="680" y="286" width="190" height="84" rx="8" fill="#e6f1ec" stroke="#447269" stroke-width="2"/>
+  <text x="775" y="322" fill="#116152" font-size="24" font-weight="700">档案收件</text>
+  <text x="775" y="352" fill="#193b34" font-size="20">9 月 25 日</text>
 
-<text x="24" y="496" fill="#203b39" font-size="20" font-weight="700">表上如果只留一格“完成日期”，要先问这张表交给谁</text>
+  <path d="M325 200 V282" fill="none" stroke="#476c62" stroke-width="2.4" marker-end="url(#tip)"/>
+  <text x="357" y="246" fill="#476c62" font-size="17">记下</text>
+  <path d="M550 200 V282" fill="none" stroke="#476c62" stroke-width="2.4" marker-end="url(#tip)"/>
+  <text x="582" y="246" fill="#476c62" font-size="17">记下</text>
+  <path d="M775 200 V282" fill="none" stroke="#476c62" stroke-width="2.4" marker-end="url(#tip)"/>
+  <text x="807" y="246" fill="#476c62" font-size="17">记下</text>
 
-<rect x="24" y="516" width="440" height="112" rx="6" fill="#f8fafc" stroke="#1d4e89" stroke-width="1.5"/>
-<text x="44" y="546" fill="#1d4e89" font-size="18" font-weight="700">交给项目交付部，排收尾工作</text>
-<text x="44" y="576" fill="#203b39" font-size="17">关心客户确认了什么。</text>
-<text x="44" y="604" fill="#203b39" font-size="17">要看的是 9 月 20 日的验收决定。</text>
+  <path d="M112 222 V328 H226" fill="none" stroke="#476c62" stroke-width="2.6" marker-end="url(#tip)"/>
+  <text x="158" y="312" fill="#476c62" font-size="18">说的是</text>
 
-<rect x="496" y="516" width="440" height="112" rx="6" fill="#f8fafc" stroke="#6b3fa0" stroke-width="1.5"/>
-<text x="516" y="546" fill="#6b3fa0" font-size="18" font-weight="700">交给商务投标部，找正式副本</text>
-<text x="516" y="576" fill="#203b39" font-size="17">关心哪份签署件已在库内。</text>
-<text x="516" y="604" fill="#203b39" font-size="17">要看的是签署之后，档案室收到的那一份。</text>
+  <path d="M968 222 V328 H874" fill="none" stroke="#476c62" stroke-width="2.6" marker-end="url(#tip)"/>
+  <text x="922" y="312" fill="#476c62" font-size="18">说的是</text>
 
-<rect x="24" y="646" width="912" height="90" rx="6" fill="#fffbeb" stroke="#b45309" stroke-width="1.5"/>
-<text x="44" y="678" fill="#92400e" font-size="18" font-weight="700">小周要决定：能不能把这份报告列进备选材料</text>
-<text x="44" y="710" fill="#3e4c59" font-size="17">走到“项目通过终验”还不能停。终验纪要写了正式签署页另行确认，看不出她手里有没有签署件。</text>
+  <path d="M420 328 H451" fill="none" stroke="#476c62" stroke-width="2.6" marker-end="url(#tip)"/>
+  <text x="436" y="316" fill="#476c62" font-size="16">随后</text>
+  <path d="M645 328 H676" fill="none" stroke="#476c62" stroke-width="2.6" marker-end="url(#tip)"/>
+  <text x="661" y="316" fill="#476c62" font-size="16">随后</text>
+
+  <rect x="230" y="500" width="190" height="62" rx="8" fill="#ffffff" stroke="#447269" stroke-width="2"/>
+  <text x="325" y="538" fill="#193b34" font-size="22" font-weight="700">项目交付部</text>
+
+  <rect x="455" y="500" width="190" height="62" rx="8" fill="#ffffff" stroke="#447269" stroke-width="2"/>
+  <text x="550" y="538" fill="#193b34" font-size="22" font-weight="700">小周</text>
+
+  <rect x="680" y="500" width="190" height="62" rx="8" fill="#ffffff" stroke="#447269" stroke-width="2"/>
+  <text x="775" y="538" fill="#193b34" font-size="22" font-weight="700">商务投标部</text>
+
+  <path d="M325 500 V374" fill="none" stroke="#476c62" stroke-width="2.4" marker-end="url(#tip)"/>
+  <text x="287" y="444" fill="#476c62" font-size="17">关心</text>
+
+  <path d="M550 500 V374" fill="none" stroke="#476c62" stroke-width="2.4" marker-end="url(#tip)"/>
+  <text x="604" y="444" fill="#476c62" font-size="17">要看签署件</text>
+
+  <path d="M775 500 V374" fill="none" stroke="#476c62" stroke-width="2.4" marker-end="url(#tip)"/>
+  <text x="813" y="444" fill="#476c62" font-size="17">关心</text>
 
 </g>
 </svg>
