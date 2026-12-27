@@ -6,7 +6,7 @@
 
 七篇 39 章、294 节。资料版号 `OE39-20261226-01`。PDF 内附相同的实验包。上版 [643 页合订稿](https://github.com/utopian-yuan/ontology-book/raw/refs/tags/reading-edition-2026-12-21/ontology-book.pdf)与[旧资料](https://github.com/utopian-yuan/ontology-book/raw/refs/tags/reading-edition-2026-12-21/BPLUS-20261221-01.zip)另存。
 
-[全书目录](#全书目录)　·　[随书实验](book/08-附录/E-实验环境与开源工程复现指南.md)　·　[邀请你一起修订](#邀请你一起修订)
+[全书目录](#全书目录)　·　[随书实验](book/08-附录/E-实验环境与开源工程复现指南.md)　·　[供应链本体笔记阅读版](notes-html/index.html)　·　[邀请你一起修订](#邀请你一起修订)
 
 如果你有 AI ToB 项目想找合作伙伴，欢迎通过官网联系我们。
 
