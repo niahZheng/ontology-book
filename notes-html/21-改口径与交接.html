@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <meta name="description" content="怎样构建本体：供应链笔记 · 供应链教学笔记">
+  <title>第 21 篇　改口径、停用旧指标，怎样交接 · 怎样构建本体：供应链笔记</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#content">跳到正文</a>
+  <div class="layout">
+    <nav aria-label="笔记目录" class="sidebar"><a class="nav-home" href="index.html">怎样构建本体：供应链笔记<span>供应链教学笔记</span></a>
+<div class="nav-group">开篇</div>
+<a href="目录.html">目录</a>
+<a href="00-怎么用这些笔记.html">怎么用这些笔记</a>
+<div class="nav-group">第一组　先决定建什么</div>
+<a href="01-这个月销量多少.html">1　这个月销量多少</a>
+<a href="02-先写下必须能回答的问题.html">2　先写下必须能回答的问题</a>
+<a href="03-什么时候值得建本体.html">3　什么时候值得建本体</a>
+<div class="nav-group">第二组　找出领域里的东西</div>
+<a href="04-业务对象.html">4　业务对象</a>
+<a href="05-业务过程.html">5　业务过程</a>
+<a href="06-度量不能合成一个销量.html">6　度量不能合成一个销量</a>
+<a href="07-名称和身份.html">7　名称和身份</a>
+<div class="nav-group">第三组　把约定写下来</div>
+<a href="08-类和个体.html">8　类和个体</a>
+<a href="09-关系与分组.html">9　关系与分组</a>
+<a href="10-三口径.html">10　三口径</a>
+<a href="11-分开查.html">11　分开查</a>
+<a href="22-层级关系.html">22　层级关系</a>
+<div class="nav-group">第四组　写成能检查的文件</div>
+<a href="12-三元组.html">12　三元组</a>
+<a href="13-用Turtle写本体.html">13　用 Turtle 写本体</a>
+<a href="14-定义标准名和别名.html">14　定义、标准名和别名</a>
+<a href="15-形状约束.html">15　形状约束</a>
+<div class="nav-group">第五组　接到数据上</div>
+<a href="16-标准名对到取数成员.html">16　标准名对到取数成员</a>
+<a href="17-别名收成标准名.html">17　别名收成标准名</a>
+<a href="18-三层对不上先查哪一层.html">18　三层对不上先查哪一层</a>
+<div class="nav-group">第六组　验收与交接</div>
+<a href="19-用问题检验本体.html">19　用问题检验本体</a>
+<a href="20-新增一个度量.html">20　新增一个度量</a>
+<a href="21-改口径与交接.html" aria-current="page">21　改口径与交接</a>
+<div class="nav-group">附录</div>
+<a href="附录-练习参考.html">练习参考</a>
+<a href="附录-构建检查清单.html">构建检查清单</a>
+<a href="例子/说明.html">教学例子</a></nav>
+    <div class="mobile-tools">
+      <details>
+        <summary>目录</summary>
+        <nav class="sidebar" aria-label="笔记目录"><a class="nav-home" href="index.html">怎样构建本体：供应链笔记<span>供应链教学笔记</span></a>
+<div class="nav-group">开篇</div>
+<a href="目录.html">目录</a>
+<a href="00-怎么用这些笔记.html">怎么用这些笔记</a>
+<div class="nav-group">第一组　先决定建什么</div>
+<a href="01-这个月销量多少.html">1　这个月销量多少</a>
+<a href="02-先写下必须能回答的问题.html">2　先写下必须能回答的问题</a>
+<a href="03-什么时候值得建本体.html">3　什么时候值得建本体</a>
+<div class="nav-group">第二组　找出领域里的东西</div>
+<a href="04-业务对象.html">4　业务对象</a>
+<a href="05-业务过程.html">5　业务过程</a>
+<a href="06-度量不能合成一个销量.html">6　度量不能合成一个销量</a>
+<a href="07-名称和身份.html">7　名称和身份</a>
+<div class="nav-group">第三组　把约定写下来</div>
+<a href="08-类和个体.html">8　类和个体</a>
+<a href="09-关系与分组.html">9　关系与分组</a>
+<a href="10-三口径.html">10　三口径</a>
+<a href="11-分开查.html">11　分开查</a>
+<a href="22-层级关系.html">22　层级关系</a>
+<div class="nav-group">第四组　写成能检查的文件</div>
+<a href="12-三元组.html">12　三元组</a>
+<a href="13-用Turtle写本体.html">13　用 Turtle 写本体</a>
+<a href="14-定义标准名和别名.html">14　定义、标准名和别名</a>
+<a href="15-形状约束.html">15　形状约束</a>
+<div class="nav-group">第五组　接到数据上</div>
+<a href="16-标准名对到取数成员.html">16　标准名对到取数成员</a>
+<a href="17-别名收成标准名.html">17　别名收成标准名</a>
+<a href="18-三层对不上先查哪一层.html">18　三层对不上先查哪一层</a>
+<div class="nav-group">第六组　验收与交接</div>
+<a href="19-用问题检验本体.html">19　用问题检验本体</a>
+<a href="20-新增一个度量.html">20　新增一个度量</a>
+<a href="21-改口径与交接.html" aria-current="page">21　改口径与交接</a>
+<div class="nav-group">附录</div>
+<a href="附录-练习参考.html">练习参考</a>
+<a href="附录-构建检查清单.html">构建检查清单</a>
+<a href="例子/说明.html">教学例子</a></nav>
+      </details>
+      <a href="index.html">笔记首页</a>
+    </div>
+    <main id="content"><article><h1 id="21">第 21 篇　改口径、停用旧指标，怎样交接</h1>
+<h2 id="_1">这篇要会什么</h2>
+<p>口径变更或旧指标停用时，能留下标准名、原因、替代指标和验收问题，让下一个人知道该问什么、不该再取哪个数。</p>
+<h2 id="_2">供应链里的一个场面</h2>
+<p>交付负责人决定：以后计划会上说的“销量”，默认不再含糊处理；同时，某个旧口径准备停用。交接时如果只说“以后按新口径”，下一个人仍不知道：</p>
+<ul>
+<li>旧标准名还能否查询</li>
+<li>新标准名是什么</li>
+<li>历史报表里的旧数怎样解释</li>
+<li>用哪几道题确认各入口已经改完</li>
+</ul>
+<p>交换表可以给指标留下状态，例如正常、已废弃但仍可查询、已停用。教学练习里先记住三种处理：</p>
+<table>
+<thead>
+<tr>
+<th>状态</th>
+<th>还能不能查</th>
+<th>交接时要写清什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>正常</td>
+<td>能</td>
+<td>标准名、定义、取数成员</td>
+</tr>
+<tr>
+<td>已废弃但仍可查询</td>
+<td>能，但要提示</td>
+<td>为什么废弃，改用哪个标准名</td>
+</tr>
+<tr>
+<td>已停用</td>
+<td>不能</td>
+<td>停用日期，再查时应明确拒绝</td>
+</tr>
+</tbody>
+</table>
+<p>假设“开票销量”要停用，改用新的开票口径。交接单至少写：</p>
+<ol>
+<li>旧标准名：开票销量</li>
+<li>状态：已停用</li>
+<li>停用日期：教学设定为 2026 年 4 月 1 日</li>
+<li>原因：开票口径改按新的确认规则</li>
+<li>替代标准名：如果已经确定，就写新名字；还没确定，就写未定，不要让人继续取旧数</li>
+<li>验收问题：再问开票销量时，系统应拒绝，并指出已停用</li>
+</ol>
+<p>改口径时，三层要一起改。只改本体、不改交换表，或者只改别名、不改定义，下一个人会在另一层看到旧意思。</p>
+<h2 id="_3">动手步骤</h2>
+<ol>
+<li>选一个教学度量，例如开票销量。</li>
+<li>写一张交接单，填上标准名、状态、日期、原因、替代名。</li>
+<li>写两道验收题：旧名字应被拒绝；新名字如果已发布，应能取到新口径。</li>
+<li>检查本体定义、别名表、交换表是否还留着旧说法。</li>
+<li>把第 19 篇的 Q3 改成停用后的预期：不再返回 980，而是明确说明已停用。</li>
+<li>请另一位同事只拿交接单和验收题，看他能否判断现在该不该再取开票销量。</li>
+</ol>
+<h2 id="_4">小练习</h2>
+<ol>
+<li>旧指标已废弃但仍可查询，和已经停用，差在哪里？</li>
+<li>为什么停用后不能悄悄改用实际销量来回答开票问题？</li>
+<li>交接时如果只改了看板标题，没有改标准名和验收题，下一个人怎样发现口径其实没改完？</li>
+</ol>
+<p>读完各篇以后，用<a href="附录-构建检查清单.html">构建检查清单</a>把一次完整构建再走一遍。练习答案在<a href="附录-练习参考.html">练习参考</a>。</p>
+<p><a href="20-新增一个度量.html">第 20 篇</a> · <a href="目录.html">目录</a> · <a href="附录-构建检查清单.html">构建检查清单</a></p></article>
+      <footer>袁梦伟、马金龙 · 广州启明致远 · 教学设定，不代表真实经营数据</footer>
+    </main>
+  </div>
+  <script>
+    const menu = document.querySelector(".mobile-tools details");
+    menu.addEventListener("click", e => {
+      if (e.target.closest("a")) menu.open = false;
+    });
+    menu.addEventListener("keydown", e => {
+      if (e.key === "Escape") {
+        menu.open = false;
+        menu.querySelector("summary").focus();
+      }
+    });
+  </script>
+</body>
+</html>

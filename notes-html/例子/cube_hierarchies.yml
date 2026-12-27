@@ -1,0 +1,24 @@
+# 从 Cube语义层MVP 的 sales_actual.yml 摘出的层级写法。
+# 这里只保留 hierarchies，用来对照“先看哪一层、再看哪一层”。
+# 这些层级排列的是取数字段，不代替本体里的类层级和组成关系。
+
+cubes:
+  - name: sales_actual
+    hierarchies:
+      - name: org
+        title: 组织
+        levels:
+          - bu_code
+          - site_base_code
+          - site_code
+      - name: bu_sbu
+        title: BU-SBU
+        levels:
+          - bu_code
+          - sbu_code
+      - name: product
+        title: 产品
+        levels:
+          - product_size
+          - model_name
+          - product_code

@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <meta name="description" content="怎样构建本体：供应链笔记 · 供应链教学笔记">
+  <title>第 8 篇　类和个体：什么是一类东西，什么是其中一个 · 怎样构建本体：供应链笔记</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#content">跳到正文</a>
+  <div class="layout">
+    <nav aria-label="笔记目录" class="sidebar"><a class="nav-home" href="index.html">怎样构建本体：供应链笔记<span>供应链教学笔记</span></a>
+<div class="nav-group">开篇</div>
+<a href="目录.html">目录</a>
+<a href="00-怎么用这些笔记.html">怎么用这些笔记</a>
+<div class="nav-group">第一组　先决定建什么</div>
+<a href="01-这个月销量多少.html">1　这个月销量多少</a>
+<a href="02-先写下必须能回答的问题.html">2　先写下必须能回答的问题</a>
+<a href="03-什么时候值得建本体.html">3　什么时候值得建本体</a>
+<div class="nav-group">第二组　找出领域里的东西</div>
+<a href="04-业务对象.html">4　业务对象</a>
+<a href="05-业务过程.html">5　业务过程</a>
+<a href="06-度量不能合成一个销量.html">6　度量不能合成一个销量</a>
+<a href="07-名称和身份.html">7　名称和身份</a>
+<div class="nav-group">第三组　把约定写下来</div>
+<a href="08-类和个体.html" aria-current="page">8　类和个体</a>
+<a href="09-关系与分组.html">9　关系与分组</a>
+<a href="10-三口径.html">10　三口径</a>
+<a href="11-分开查.html">11　分开查</a>
+<a href="22-层级关系.html">22　层级关系</a>
+<div class="nav-group">第四组　写成能检查的文件</div>
+<a href="12-三元组.html">12　三元组</a>
+<a href="13-用Turtle写本体.html">13　用 Turtle 写本体</a>
+<a href="14-定义标准名和别名.html">14　定义、标准名和别名</a>
+<a href="15-形状约束.html">15　形状约束</a>
+<div class="nav-group">第五组　接到数据上</div>
+<a href="16-标准名对到取数成员.html">16　标准名对到取数成员</a>
+<a href="17-别名收成标准名.html">17　别名收成标准名</a>
+<a href="18-三层对不上先查哪一层.html">18　三层对不上先查哪一层</a>
+<div class="nav-group">第六组　验收与交接</div>
+<a href="19-用问题检验本体.html">19　用问题检验本体</a>
+<a href="20-新增一个度量.html">20　新增一个度量</a>
+<a href="21-改口径与交接.html">21　改口径与交接</a>
+<div class="nav-group">附录</div>
+<a href="附录-练习参考.html">练习参考</a>
+<a href="附录-构建检查清单.html">构建检查清单</a>
+<a href="例子/说明.html">教学例子</a></nav>
+    <div class="mobile-tools">
+      <details>
+        <summary>目录</summary>
+        <nav class="sidebar" aria-label="笔记目录"><a class="nav-home" href="index.html">怎样构建本体：供应链笔记<span>供应链教学笔记</span></a>
+<div class="nav-group">开篇</div>
+<a href="目录.html">目录</a>
+<a href="00-怎么用这些笔记.html">怎么用这些笔记</a>
+<div class="nav-group">第一组　先决定建什么</div>
+<a href="01-这个月销量多少.html">1　这个月销量多少</a>
+<a href="02-先写下必须能回答的问题.html">2　先写下必须能回答的问题</a>
+<a href="03-什么时候值得建本体.html">3　什么时候值得建本体</a>
+<div class="nav-group">第二组　找出领域里的东西</div>
+<a href="04-业务对象.html">4　业务对象</a>
+<a href="05-业务过程.html">5　业务过程</a>
+<a href="06-度量不能合成一个销量.html">6　度量不能合成一个销量</a>
+<a href="07-名称和身份.html">7　名称和身份</a>
+<div class="nav-group">第三组　把约定写下来</div>
+<a href="08-类和个体.html" aria-current="page">8　类和个体</a>
+<a href="09-关系与分组.html">9　关系与分组</a>
+<a href="10-三口径.html">10　三口径</a>
+<a href="11-分开查.html">11　分开查</a>
+<a href="22-层级关系.html">22　层级关系</a>
+<div class="nav-group">第四组　写成能检查的文件</div>
+<a href="12-三元组.html">12　三元组</a>
+<a href="13-用Turtle写本体.html">13　用 Turtle 写本体</a>
+<a href="14-定义标准名和别名.html">14　定义、标准名和别名</a>
+<a href="15-形状约束.html">15　形状约束</a>
+<div class="nav-group">第五组　接到数据上</div>
+<a href="16-标准名对到取数成员.html">16　标准名对到取数成员</a>
+<a href="17-别名收成标准名.html">17　别名收成标准名</a>
+<a href="18-三层对不上先查哪一层.html">18　三层对不上先查哪一层</a>
+<div class="nav-group">第六组　验收与交接</div>
+<a href="19-用问题检验本体.html">19　用问题检验本体</a>
+<a href="20-新增一个度量.html">20　新增一个度量</a>
+<a href="21-改口径与交接.html">21　改口径与交接</a>
+<div class="nav-group">附录</div>
+<a href="附录-练习参考.html">练习参考</a>
+<a href="附录-构建检查清单.html">构建检查清单</a>
+<a href="例子/说明.html">教学例子</a></nav>
+      </details>
+      <a href="index.html">笔记首页</a>
+    </div>
+    <main id="content"><article><h1 id="8">第 8 篇　类和个体：什么是一类东西，什么是其中一个</h1>
+<h2 id="_1">这篇要会什么</h2>
+<p>能判断一个名字说的是一类东西，还是这类东西里的某一个，并按这个区别去登记。</p>
+<h2 id="_2">供应链里的一个场面</h2>
+<p>“客户”可以指一类对象：凡是购买或接受交付的，都是客户。甲客户是其中一个具体客户。</p>
+<p>“实际销量”也可以指一类度量。教学本体里，交付过程上的实际销量被登记成一个度量个体，标准名就叫实际销量。</p>
+<p>建模时先分清两层：</p>
+<ul>
+<li><strong>类</strong>：一类东西的入选条件。例如客户类、度量、交付过程。</li>
+<li><strong>个体</strong>：这类东西里可以单独指出来的那一个。例如甲客户、实际销量、交付。</li>
+</ul>
+<p>教学本体里可以这样对照：</p>
+<table>
+<thead>
+<tr>
+<th>名字</th>
+<th>它是类还是个体</th>
+<th>为什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>客户类</td>
+<td>类</td>
+<td>规定什么样的对象算客户</td>
+</tr>
+<tr>
+<td>客户</td>
+<td>个体</td>
+<td>问数时用来分组的那个业务对象</td>
+</tr>
+<tr>
+<td>度量</td>
+<td>类</td>
+<td>规定什么样的概念算度量</td>
+</tr>
+<tr>
+<td>实际销量</td>
+<td>个体</td>
+<td>一个具体口径</td>
+</tr>
+<tr>
+<td>交付过程</td>
+<td>类</td>
+<td>一类交付活动</td>
+</tr>
+<tr>
+<td>交付</td>
+<td>个体</td>
+<td>当前模型里的那个交付过程</td>
+</tr>
+</tbody>
+</table>
+<p>类回答“这是哪一类”。个体回答“这是哪一个”。把类和个体写成同一个名字，后面就很难判断：你是在给一类东西下定义，还是在登记其中一个。</p>
+<p>教学模板里，业务对象个体常常同时标上自己的类和 <code>BusinessObject</code>。例如 <code>:客户</code> 既是客户类的个体，也是业务对象。这样问数时才能按业务对象来分组。</p>
+<p>工厂这里更容易混。请把三个名字分开：</p>
+<table>
+<thead>
+<tr>
+<th>名字</th>
+<th>它是什么</th>
+<th>用来回答什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>:Factory</code></td>
+<td>类</td>
+<td>什么样的对象算工厂</td>
+</tr>
+<tr>
+<td><code>:工厂</code></td>
+<td>维度个体</td>
+<td>问数时能不能按工厂这一层分组、下钻</td>
+</tr>
+<tr>
+<td><code>:A工厂</code></td>
+<td>具体个体</td>
+<td>这一座工厂在哪里</td>
+</tr>
+</tbody>
+</table>
+<p>所以，<code>:Factory rdfs:subClassOf :Place</code> 说的是工厂是一种地点。<code>:A工厂 :locatedIn :广州基地</code> 说的是这一座工厂在广州基地。<code>:工厂 :locatedIn :基地</code> 说的是问数下钻时，工厂这一层挂在基地这一层下面。</p>
+<h2 id="_3">动手步骤</h2>
+<ol>
+<li>列出六个名字：客户类、客户、度量、实际销量、交付过程、交付。</li>
+<li>给每个名字标注类或个体。</li>
+<li>给“客户类”写一句入选条件：购买或接受交付的客户。</li>
+<li>给“实际销量”写一句它为什么是个体：它是一个具体口径，不是所有度量的总称。</li>
+<li>打开教学本体，找到 <code>:Customer</code> 和 <code>:客户</code>，确认一个是类，一个是个体。</li>
+<li>再找到 <code>:Factory</code>、<code>:工厂</code>、<code>:A工厂</code>，分别说出它们回答的问题。</li>
+</ol>
+<h2 id="_4">小练习</h2>
+<ol>
+<li>“尺寸”在教学本体里是个体。它的类叫什么？</li>
+<li>如果把“实际销量”建成类，再把三月那一笔 1200 片建成个体，和现在“实际销量本身就是度量个体”的做法，差在哪里？本笔记先采用哪一种，为什么？</li>
+<li>甲客户是不是客户类的一个成员？“客户”这个标准名在教学本体里登记的是类，还是个体？</li>
+<li>要写“A工厂位于广州基地”，应使用 <code>:Factory</code>、<code>:工厂</code> 还是 <code>:A工厂</code>？为什么？</li>
+</ol>
+<p>下一篇写关系。一个度量属于哪个过程，可以按什么对象分组。</p>
+<p><a href="07-名称和身份.html">第 7 篇</a> · <a href="目录.html">目录</a> · <a href="09-关系与分组.html">第 9 篇</a></p></article>
+      <footer>袁梦伟、马金龙 · 广州启明致远 · 教学设定，不代表真实经营数据</footer>
+    </main>
+  </div>
+  <script>
+    const menu = document.querySelector(".mobile-tools details");
+    menu.addEventListener("click", e => {
+      if (e.target.closest("a")) menu.open = false;
+    });
+    menu.addEventListener("keydown", e => {
+      if (e.key === "Escape") {
+        menu.open = false;
+        menu.querySelector("summary").focus();
+      }
+    });
+  </script>
+</body>
+</html>

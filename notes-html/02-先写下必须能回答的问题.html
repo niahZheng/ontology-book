@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <meta name="description" content="怎样构建本体：供应链笔记 · 供应链教学笔记">
+  <title>第 2 篇　先写下本体必须能回答的问题 · 怎样构建本体：供应链笔记</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#content">跳到正文</a>
+  <div class="layout">
+    <nav aria-label="笔记目录" class="sidebar"><a class="nav-home" href="index.html">怎样构建本体：供应链笔记<span>供应链教学笔记</span></a>
+<div class="nav-group">开篇</div>
+<a href="目录.html">目录</a>
+<a href="00-怎么用这些笔记.html">怎么用这些笔记</a>
+<div class="nav-group">第一组　先决定建什么</div>
+<a href="01-这个月销量多少.html">1　这个月销量多少</a>
+<a href="02-先写下必须能回答的问题.html" aria-current="page">2　先写下必须能回答的问题</a>
+<a href="03-什么时候值得建本体.html">3　什么时候值得建本体</a>
+<div class="nav-group">第二组　找出领域里的东西</div>
+<a href="04-业务对象.html">4　业务对象</a>
+<a href="05-业务过程.html">5　业务过程</a>
+<a href="06-度量不能合成一个销量.html">6　度量不能合成一个销量</a>
+<a href="07-名称和身份.html">7　名称和身份</a>
+<div class="nav-group">第三组　把约定写下来</div>
+<a href="08-类和个体.html">8　类和个体</a>
+<a href="09-关系与分组.html">9　关系与分组</a>
+<a href="10-三口径.html">10　三口径</a>
+<a href="11-分开查.html">11　分开查</a>
+<a href="22-层级关系.html">22　层级关系</a>
+<div class="nav-group">第四组　写成能检查的文件</div>
+<a href="12-三元组.html">12　三元组</a>
+<a href="13-用Turtle写本体.html">13　用 Turtle 写本体</a>
+<a href="14-定义标准名和别名.html">14　定义、标准名和别名</a>
+<a href="15-形状约束.html">15　形状约束</a>
+<div class="nav-group">第五组　接到数据上</div>
+<a href="16-标准名对到取数成员.html">16　标准名对到取数成员</a>
+<a href="17-别名收成标准名.html">17　别名收成标准名</a>
+<a href="18-三层对不上先查哪一层.html">18　三层对不上先查哪一层</a>
+<div class="nav-group">第六组　验收与交接</div>
+<a href="19-用问题检验本体.html">19　用问题检验本体</a>
+<a href="20-新增一个度量.html">20　新增一个度量</a>
+<a href="21-改口径与交接.html">21　改口径与交接</a>
+<div class="nav-group">附录</div>
+<a href="附录-练习参考.html">练习参考</a>
+<a href="附录-构建检查清单.html">构建检查清单</a>
+<a href="例子/说明.html">教学例子</a></nav>
+    <div class="mobile-tools">
+      <details>
+        <summary>目录</summary>
+        <nav class="sidebar" aria-label="笔记目录"><a class="nav-home" href="index.html">怎样构建本体：供应链笔记<span>供应链教学笔记</span></a>
+<div class="nav-group">开篇</div>
+<a href="目录.html">目录</a>
+<a href="00-怎么用这些笔记.html">怎么用这些笔记</a>
+<div class="nav-group">第一组　先决定建什么</div>
+<a href="01-这个月销量多少.html">1　这个月销量多少</a>
+<a href="02-先写下必须能回答的问题.html" aria-current="page">2　先写下必须能回答的问题</a>
+<a href="03-什么时候值得建本体.html">3　什么时候值得建本体</a>
+<div class="nav-group">第二组　找出领域里的东西</div>
+<a href="04-业务对象.html">4　业务对象</a>
+<a href="05-业务过程.html">5　业务过程</a>
+<a href="06-度量不能合成一个销量.html">6　度量不能合成一个销量</a>
+<a href="07-名称和身份.html">7　名称和身份</a>
+<div class="nav-group">第三组　把约定写下来</div>
+<a href="08-类和个体.html">8　类和个体</a>
+<a href="09-关系与分组.html">9　关系与分组</a>
+<a href="10-三口径.html">10　三口径</a>
+<a href="11-分开查.html">11　分开查</a>
+<a href="22-层级关系.html">22　层级关系</a>
+<div class="nav-group">第四组　写成能检查的文件</div>
+<a href="12-三元组.html">12　三元组</a>
+<a href="13-用Turtle写本体.html">13　用 Turtle 写本体</a>
+<a href="14-定义标准名和别名.html">14　定义、标准名和别名</a>
+<a href="15-形状约束.html">15　形状约束</a>
+<div class="nav-group">第五组　接到数据上</div>
+<a href="16-标准名对到取数成员.html">16　标准名对到取数成员</a>
+<a href="17-别名收成标准名.html">17　别名收成标准名</a>
+<a href="18-三层对不上先查哪一层.html">18　三层对不上先查哪一层</a>
+<div class="nav-group">第六组　验收与交接</div>
+<a href="19-用问题检验本体.html">19　用问题检验本体</a>
+<a href="20-新增一个度量.html">20　新增一个度量</a>
+<a href="21-改口径与交接.html">21　改口径与交接</a>
+<div class="nav-group">附录</div>
+<a href="附录-练习参考.html">练习参考</a>
+<a href="附录-构建检查清单.html">构建检查清单</a>
+<a href="例子/说明.html">教学例子</a></nav>
+      </details>
+      <a href="index.html">笔记首页</a>
+    </div>
+    <main id="content"><article><h1 id="2">第 2 篇　先写下本体必须能回答的问题</h1>
+<h2 id="_1">这篇要会什么</h2>
+<p>能把一句含糊的业务问话，写成别人可以独立核对的问题：问的是哪个口径、哪段时间、按什么对象看、答案长什么样。</p>
+<h2 id="_2">供应链里的一个场面</h2>
+<p>第 1 篇里，三个人对“这个月销量多少”给出了三个数。现在请你先别建模型。先把问题写清楚。</p>
+<p>一份能拿去验收的问题，至少要写明五件事：</p>
+<table>
+<thead>
+<tr>
+<th>要写明的事</th>
+<th>三月这个例子里怎么写</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>问谁</td>
+<td>计划员</td>
+</tr>
+<tr>
+<td>问什么</td>
+<td>2026 年 3 月甲客户 P-100 的实际销量</td>
+</tr>
+<tr>
+<td>答案长什么样</td>
+<td>一个片数，并注明口径是实际销量</td>
+</tr>
+<tr>
+<td>用哪些记录</td>
+<td>销售确认记录</td>
+</tr>
+<tr>
+<td>答不出时怎么办</td>
+<td>说明缺的是哪一种记录，不要改用出货数量顶上</td>
+</tr>
+</tbody>
+</table>
+<p>这样写完，别人才能拿同一份记录重算一遍。如果问题仍写成“销量多少”，三个人都会觉得自己答对了，验收的人却无法判断谁该被采用。</p>
+<p>这类事先写下来、用来规定模型必须能回答什么的问题，叫<strong>能力问题</strong>。它先规定模型要会什么，再决定模型里要留下哪些概念。</p>
+<h2 id="_3">动手步骤</h2>
+<ol>
+<li>从第 1 篇那句“这个月销量多少”出发。</li>
+<li>先选定一个口径。本篇先选实际销量。</li>
+<li>补上时间、客户、料号。教学例子里是 2026 年 3 月、甲客户、P-100。</li>
+<li>写明答案是片数，并写明不得用出货数量或开票销量代替。</li>
+<li>再写两道配套问题：
+   - 2026 年 3 月甲客户 P-100 的出货数量是多少片？
+   - 2026 年 3 月甲客户 P-100 的开票销量是多少片？</li>
+<li>把三道题的预期答案分别写成 1200、1100、980。这些数字来自教学记录，不是现场统计。</li>
+</ol>
+<p>写完后遮住答案，只拿问题和三月交付记录，看另一位同事能不能算出同样的三个数。</p>
+<h2 id="_4">小练习</h2>
+<ol>
+<li>把“这个月出货怎么样”改写成一道能力问题。至少补上口径、时间、对象和答案形式。</li>
+<li>有人把能力问题写成“系统要支持销量分析”。这句话为什么还不能拿去验收？</li>
+<li>如果三月销售确认记录没有送来，实际销量这道题应该怎样回答？能不能先交出货数量？</li>
+</ol>
+<p>下一篇要判断：这些区别是写进一张对照表就够了，还是值得建成共同维护的本体。</p>
+<p><a href="01-这个月销量多少.html">第 1 篇</a> · <a href="目录.html">目录</a> · <a href="03-什么时候值得建本体.html">第 3 篇</a></p></article>
+      <footer>袁梦伟、马金龙 · 广州启明致远 · 教学设定，不代表真实经营数据</footer>
+    </main>
+  </div>
+  <script>
+    const menu = document.querySelector(".mobile-tools details");
+    menu.addEventListener("click", e => {
+      if (e.target.closest("a")) menu.open = false;
+    });
+    menu.addEventListener("keydown", e => {
+      if (e.key === "Escape") {
+        menu.open = false;
+        menu.querySelector("summary").focus();
+      }
+    });
+  </script>
+</body>
+</html>

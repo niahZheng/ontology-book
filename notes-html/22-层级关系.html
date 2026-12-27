@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <meta name="description" content="怎样构建本体：供应链笔记 · 供应链教学笔记">
+  <title>第 22 篇　层级关系：类层级、组成层级，以及 Cube 怎样下钻 · 怎样构建本体：供应链笔记</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#content">跳到正文</a>
+  <div class="layout">
+    <nav aria-label="笔记目录" class="sidebar"><a class="nav-home" href="index.html">怎样构建本体：供应链笔记<span>供应链教学笔记</span></a>
+<div class="nav-group">开篇</div>
+<a href="目录.html">目录</a>
+<a href="00-怎么用这些笔记.html">怎么用这些笔记</a>
+<div class="nav-group">第一组　先决定建什么</div>
+<a href="01-这个月销量多少.html">1　这个月销量多少</a>
+<a href="02-先写下必须能回答的问题.html">2　先写下必须能回答的问题</a>
+<a href="03-什么时候值得建本体.html">3　什么时候值得建本体</a>
+<div class="nav-group">第二组　找出领域里的东西</div>
+<a href="04-业务对象.html">4　业务对象</a>
+<a href="05-业务过程.html">5　业务过程</a>
+<a href="06-度量不能合成一个销量.html">6　度量不能合成一个销量</a>
+<a href="07-名称和身份.html">7　名称和身份</a>
+<div class="nav-group">第三组　把约定写下来</div>
+<a href="08-类和个体.html">8　类和个体</a>
+<a href="09-关系与分组.html">9　关系与分组</a>
+<a href="10-三口径.html">10　三口径</a>
+<a href="11-分开查.html">11　分开查</a>
+<a href="22-层级关系.html" aria-current="page">22　层级关系</a>
+<div class="nav-group">第四组　写成能检查的文件</div>
+<a href="12-三元组.html">12　三元组</a>
+<a href="13-用Turtle写本体.html">13　用 Turtle 写本体</a>
+<a href="14-定义标准名和别名.html">14　定义、标准名和别名</a>
+<a href="15-形状约束.html">15　形状约束</a>
+<div class="nav-group">第五组　接到数据上</div>
+<a href="16-标准名对到取数成员.html">16　标准名对到取数成员</a>
+<a href="17-别名收成标准名.html">17　别名收成标准名</a>
+<a href="18-三层对不上先查哪一层.html">18　三层对不上先查哪一层</a>
+<div class="nav-group">第六组　验收与交接</div>
+<a href="19-用问题检验本体.html">19　用问题检验本体</a>
+<a href="20-新增一个度量.html">20　新增一个度量</a>
+<a href="21-改口径与交接.html">21　改口径与交接</a>
+<div class="nav-group">附录</div>
+<a href="附录-练习参考.html">练习参考</a>
+<a href="附录-构建检查清单.html">构建检查清单</a>
+<a href="例子/说明.html">教学例子</a></nav>
+    <div class="mobile-tools">
+      <details>
+        <summary>目录</summary>
+        <nav class="sidebar" aria-label="笔记目录"><a class="nav-home" href="index.html">怎样构建本体：供应链笔记<span>供应链教学笔记</span></a>
+<div class="nav-group">开篇</div>
+<a href="目录.html">目录</a>
+<a href="00-怎么用这些笔记.html">怎么用这些笔记</a>
+<div class="nav-group">第一组　先决定建什么</div>
+<a href="01-这个月销量多少.html">1　这个月销量多少</a>
+<a href="02-先写下必须能回答的问题.html">2　先写下必须能回答的问题</a>
+<a href="03-什么时候值得建本体.html">3　什么时候值得建本体</a>
+<div class="nav-group">第二组　找出领域里的东西</div>
+<a href="04-业务对象.html">4　业务对象</a>
+<a href="05-业务过程.html">5　业务过程</a>
+<a href="06-度量不能合成一个销量.html">6　度量不能合成一个销量</a>
+<a href="07-名称和身份.html">7　名称和身份</a>
+<div class="nav-group">第三组　把约定写下来</div>
+<a href="08-类和个体.html">8　类和个体</a>
+<a href="09-关系与分组.html">9　关系与分组</a>
+<a href="10-三口径.html">10　三口径</a>
+<a href="11-分开查.html">11　分开查</a>
+<a href="22-层级关系.html" aria-current="page">22　层级关系</a>
+<div class="nav-group">第四组　写成能检查的文件</div>
+<a href="12-三元组.html">12　三元组</a>
+<a href="13-用Turtle写本体.html">13　用 Turtle 写本体</a>
+<a href="14-定义标准名和别名.html">14　定义、标准名和别名</a>
+<a href="15-形状约束.html">15　形状约束</a>
+<div class="nav-group">第五组　接到数据上</div>
+<a href="16-标准名对到取数成员.html">16　标准名对到取数成员</a>
+<a href="17-别名收成标准名.html">17　别名收成标准名</a>
+<a href="18-三层对不上先查哪一层.html">18　三层对不上先查哪一层</a>
+<div class="nav-group">第六组　验收与交接</div>
+<a href="19-用问题检验本体.html">19　用问题检验本体</a>
+<a href="20-新增一个度量.html">20　新增一个度量</a>
+<a href="21-改口径与交接.html">21　改口径与交接</a>
+<div class="nav-group">附录</div>
+<a href="附录-练习参考.html">练习参考</a>
+<a href="附录-构建检查清单.html">构建检查清单</a>
+<a href="例子/说明.html">教学例子</a></nav>
+      </details>
+      <a href="index.html">笔记首页</a>
+    </div>
+    <main id="content"><article><h1 id="22-cube">第 22 篇　层级关系：类层级、组成层级，以及 Cube 怎样下钻</h1>
+<h2 id="_1">这篇要会什么</h2>
+<p>看见一张上下分层的图，能判断它是“是一种”、“是一部分”，还是“下钻路径”；能在本体里写对，也能说出 Cube 里对应的层级是怎样落地的。</p>
+<h2 id="_2">供应链里的一个场面</h2>
+<p>计划员先看三月各 BU 的实际销量，再点开某个 BU，看它下面各个 SBU。接着又问：工厂算不算一种基地？</p>
+<p>这两问看起来都像“往下走一层”，其实不是同一种层级。</p>
+<ul>
+<li>“工厂是不是一种基地？”问的是类。工厂是一种地点，基地也是一种地点。工厂本身并不是基地。</li>
+<li>“这个 BU 下面有哪些 SBU？”问的是组成。SBU 属于这个 BU，SBU 并不是一种 BU。</li>
+</ul>
+<p>如果把这两种关系写成同一种，后面下钻就会走错。把 SBU 写成 BU 的子类，就会推出“每个 SBU 都是一个 BU”。把工厂写成基地的一部分，又会让人以为工厂只是基地里面的一个零件，而不是另一种地点。</p>
+<p>本体里常见的层级有三种。</p>
+<p><strong>类层级</strong>说的是：下面这一类，每一个都属于上面那一类。教学本体里这样写：</p>
+<pre><code class="language-turtle">:Place a owl:Class ; rdfs:subClassOf :BusinessObject .
+:Factory a owl:Class ; rdfs:subClassOf :Place .
+:Base a owl:Class ; rdfs:subClassOf :Place .
+</code></pre>
+<p>读出来就是：工厂是一种地点，基地也是一种地点，地点是一种业务对象。确认某个对象是工厂以后，就可以把它算进地点，也可以算进业务对象。</p>
+<p><strong>组成层级</strong>说的是：下面这个对象，属于上面那个对象，或位于上面那个地方。这里要先分清两种个体。</p>
+<p>一种是问数用的维度对象。教学本体里的 <code>:工厂</code>、<code>:基地</code>、<code>:Site</code> 属于这一种。它们表示下钻时的一层，不是某一座具体工厂或基地：</p>
+<pre><code class="language-turtle">:工厂 a :Factory, :BusinessObject, owl:NamedIndividual ;
+  skos:definition &quot;问数时用来分组和下钻的工厂维度。它表示“工厂”这一层，不是某一座具体工厂。&quot;@zh ;
+  :locatedIn :基地, :Site .
+</code></pre>
+<p><code>:工厂 :locatedIn :基地</code> 的意思是：问数时，“工厂”这一层挂在“基地”这一层下面。根因分析从基地往下钻，才能找到工厂。</p>
+<p>另一种是具体对象。要登记一座名叫 A工厂 的厂，应当另写一个个体：</p>
+<pre><code class="language-turtle">:A工厂 a :Factory, owl:NamedIndividual ;
+  rdfs:label &quot;A工厂&quot;@zh ;
+  skos:definition &quot;教学设定中的一座具体工厂。它是工厂类的一个成员。&quot;@zh ;
+  :locatedIn :广州基地 .
+</code></pre>
+<p>这样读才通：A工厂位于广州基地。<code>:Factory</code> 是类，<code>:工厂</code> 是维度，<code>:A工厂</code> 是一座具体工厂。三个名字不能互相顶替。</p>
+<p>维度之间的组成关系还可以这样写：</p>
+<pre><code class="language-turtle">:SBU :partOf :BU .
+:BU :hasPart :SBU .
+:Site :locatedIn :基地 .
+:料号 :ofModel :机型号 .
+</code></pre>
+<p>SBU 属于 BU，Site 位于基地，料号属于某个机型。一个 BU 可以有多个 SBU。换了一个 SBU，原来的 BU 还在。</p>
+<p><strong>主题层级</strong>说的是：下面这个词，归在上面那个主题下。它方便检索，但不等于子类。供应链问数里更常用前两种。主题层级常见于词表，例如 SKOS 的上位、下位。不要拿 <code>rdfs:subClassOf</code> 去套主题词。</p>
+<p>判断时先问一句：下层的每一个，是不是都还是上层那种东西？工厂都是地点，所以工厂类可以做地点类的子类。SBU 不是 BU，所以只能写 <code>:partOf</code>。</p>
+<h2 id="cube">Cube 也有类似功能，它是怎样实现的</h2>
+<p>Cube 语义层里也有层级，但它管的是另一件事：人怎样从粗一层看到细一层，以及程序按哪条路径下钻。它不负责判断“工厂是不是一种地点”。这件事仍写在本体里。</p>
+<p>这套问数工程里，层级落在两处。</p>
+<p><strong>第一处是 Cube 模型里的 <code>hierarchies</code>。</strong> 它把已经登记好的维度排成一条下钻路径。以实际销量所在的 cube 为例，原模型这样写：</p>
+<pre><code class="language-yaml">hierarchies:
+  - name: org
+    title: 组织
+    levels:
+      - bu_code
+      - site_base_code
+      - site_code
+  - name: bu_sbu
+    title: BU-SBU
+    levels:
+      - bu_code
+      - sbu_code
+  - name: product
+    title: 产品
+    levels:
+      - product_size
+      - model_name
+      - product_code
+</code></pre>
+<p>读法是：</p>
+<ul>
+<li><code>org</code>：先看 BU，再看基地，再看 Site。</li>
+<li><code>bu_sbu</code>：先看 BU，再看 SBU。</li>
+<li><code>product</code>：先看尺寸，再看机型，再看料号。</li>
+</ul>
+<p>视图可以把这些层级名一并暴露出去，例如销量达成视图会引入 <code>org</code>、<code>bu_sbu</code>、<code>product</code>。这样，取数入口知道这个 cube 允许按哪条路径往下看。</p>
+<p>这里的层级是<strong>维度排列</strong>。<code>bu_code</code> 和 <code>sbu_code</code> 是两列取数字段。Cube 按这个顺序组织下钻，并不因此宣布“SBU 是一种 BU”。字段从哪张表来、怎样汇总，仍由 Cube 的维度和度量负责。</p>
+<p><strong>第二处是本体里的业务对象关系，供根因分析下钻。</strong> 问数工程的根因分析不把下钻链写死在程序里。它读取本体中的这些关系：</p>
+<ul>
+<li>子指向父：<code>partOf</code>、<code>locatedIn</code>、<code>ofModel</code>、<code>attributeOf</code>、<code>stageOf</code></li>
+<li>父指向子：<code>hasPart</code>、<code>locationOf</code>、<code>hasPartNumber</code>、<code>hasAttribute</code>、<code>hasStage</code></li>
+</ul>
+<p>程序把这些三元组收成“父维度 → 子维度”。按现有本体，会得到例如：</p>
+<table>
+<thead>
+<tr>
+<th>当前看到的对象</th>
+<th>可以下钻到</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BU</td>
+<td>SBU</td>
+</tr>
+<tr>
+<td>基地</td>
+<td>Site、工厂</td>
+</tr>
+<tr>
+<td>机型号</td>
+<td>料号</td>
+</tr>
+<tr>
+<td>料号</td>
+<td>尺寸等属性</td>
+</tr>
+</tbody>
+</table>
+<p>用户先看某个基地，再要求下钻时，系统就沿着这张表找到 Site 或工厂，并带上刚才选定的基地作为过滤条件。拆解时能用哪些维度，还要看这个度量的 <code>:alignOn</code>，以及主视图里是否真有对应字段。本体说可以按工厂看，视图里却没有工厂列，这一层仍然下不去。</p>
+<p>所以两边要一起看：</p>
+<table>
+<thead>
+<tr>
+<th>要回答的问题</th>
+<th>写在哪里</th>
+<th>起什么作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>工厂是不是一种地点</td>
+<td>本体的 <code>rdfs:subClassOf</code></td>
+<td>类层级，供归类和推理</td>
+</tr>
+<tr>
+<td>SBU 属于哪个 BU</td>
+<td>本体的 <code>:partOf</code> / <code>:hasPart</code></td>
+<td>组成层级，供理解和根因下钻</td>
+</tr>
+<tr>
+<td>先看 BU 再看 SBU 时，取哪两列</td>
+<td>Cube 的 <code>hierarchies</code></td>
+<td>取数路径，供按层展开</td>
+</tr>
+<tr>
+<td>这个度量能不能按 SBU 分组</td>
+<td>本体的 <code>:alignOn</code>，加上视图字段</td>
+<td>决定这一层能不能真的查出来</td>
+</tr>
+</tbody>
+</table>
+<p>Cube 的层级能让人一层层点下去。它代替不了本体里的类层级和组成层级。本体把关系写对了，Cube 才能按正确的对象去取数、去下钻。</p>
+<h2 id="_3">动手步骤</h2>
+<ol>
+<li>写下两句话：“工厂是一种地点。”“SBU 属于 BU。”</li>
+<li>判断第一句该用 <code>rdfs:subClassOf</code>，第二句该用 <code>:partOf</code>。</li>
+<li>打开<a href="例子/ontology.ttl.html">教学本体</a>，找到 <code>:Factory</code>、<code>:工厂</code>、<code>:A工厂</code>、<code>:SBU</code>、<code>:partOf</code>、<code>:locatedIn</code>。确认一个是类，一个是维度，一个是具体工厂。</li>
+<li>打开<a href="例子/cube_hierarchies.yml.html">Cube 层级摘录</a>，读出 <code>bu_sbu</code> 的两层分别是哪一列。</li>
+<li>假设根因分析当前停在“基地”。按本体关系，列出下一步可以下钻的对象。</li>
+<li>再问一句：如果实际销量的 <code>:alignOn</code> 里没有工厂，即使层级表里有“基地 → 工厂”，能不能按工厂拆解实际销量？</li>
+</ol>
+<h2 id="_4">小练习</h2>
+<ol>
+<li>为什么不能写 <code>:SBU rdfs:subClassOf :BU</code>？</li>
+<li>Cube 的 <code>bu_sbu</code> 层级已经写了 <code>bu_code</code>、<code>sbu_code</code>。这能不能代替本体里的 <code>:SBU :partOf :BU</code>？差在哪里？</li>
+<li>用户从“基地”下钻。根因分析为什么能找到 Site 和工厂？它读的是 Cube 的 <code>hierarchies</code>，还是本体里的关系？</li>
+<li>料号和机型号之间，应写成子类，还是写成 <code>:ofModel</code>？为什么？</li>
+<li><code>:Factory</code>、<code>:工厂</code>、<code>:A工厂</code> 分别是什么？要登记“A工厂位于广州基地”，该写哪一句？</li>
+</ol>
+<p>下一篇开始把这些话写成文件。先看一句事实怎样写成三元组。</p>
+<p><a href="11-分开查.html">第 11 篇</a> · <a href="目录.html">目录</a> · <a href="12-三元组.html">第 12 篇</a></p></article>
+      <footer>袁梦伟、马金龙 · 广州启明致远 · 教学设定，不代表真实经营数据</footer>
+    </main>
+  </div>
+  <script>
+    const menu = document.querySelector(".mobile-tools details");
+    menu.addEventListener("click", e => {
+      if (e.target.closest("a")) menu.open = false;
+    });
+    menu.addEventListener("keydown", e => {
+      if (e.key === "Escape") {
+        menu.open = false;
+        menu.querySelector("summary").focus();
+      }
+    });
+  </script>
+</body>
+</html>

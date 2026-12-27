@@ -1,0 +1,264 @@
+# 教学用供应链问数本体。定义按教学需要写清口径。
+@prefix : <http://isc.askdata.local/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+: a owl:Ontology ;
+  rdfs:label "供应链问数本体"@zh ;
+  rdfs:comment "教学用精简本体。概念和标准名与制造模板一致。"@zh .
+
+:DomainConcept a owl:Class ;
+  rdfs:label "领域概念"@zh ;
+  skos:definition "供应链领域本体的顶层概念，下面分成业务对象、业务过程、度量和查询规则。"@zh .
+
+:BusinessObject a owl:Class ; rdfs:subClassOf :DomainConcept ;
+  rdfs:label "业务对象"@zh ;
+  skos:definition "供应链中可识别、也可作为分析轴的业务对象。"@zh .
+
+:Organization a owl:Class ; rdfs:subClassOf :BusinessObject ;
+  rdfs:label "组织"@zh ;
+  skos:definition "经营组织，如 BU、SBU。"@zh .
+
+:Customer a owl:Class ; rdfs:subClassOf :BusinessObject ;
+  rdfs:label "客户类"@zh ;
+  skos:definition "购买或接受交付的客户。"@zh .
+
+:Place a owl:Class ; rdfs:subClassOf :BusinessObject ;
+  rdfs:label "地点"@zh ;
+  skos:definition "基地、Site、工厂等空间对象。"@zh .
+
+:Base a owl:Class ; rdfs:subClassOf :Place ;
+  rdfs:label "基地类"@zh .
+
+:SitePlace a owl:Class ; rdfs:subClassOf :Place ;
+  rdfs:label "Site类"@zh .
+
+:Factory a owl:Class ; rdfs:subClassOf :Place ;
+  rdfs:label "工厂类"@zh .
+
+:Product a owl:Class ; rdfs:subClassOf :BusinessObject ;
+  rdfs:label "产品"@zh ;
+  skos:definition "机型、料号、尺寸及产品属性。"@zh .
+
+:ProductModel a owl:Class ; rdfs:subClassOf :Product ;
+  rdfs:label "机型"@zh .
+
+:PartNumber a owl:Class ; rdfs:subClassOf :Product ;
+  rdfs:label "料号类"@zh ;
+  skos:definition "产品料号。Product ID 是同一对象的别名。"@zh ;
+  skos:altLabel "Product ID"@en .
+
+:ProductSize a owl:Class ; rdfs:subClassOf :Product ;
+  rdfs:label "尺寸类"@zh .
+
+:TimePeriod a owl:Class ; rdfs:subClassOf :BusinessObject ;
+  rdfs:label "时间周期"@zh .
+
+:BusinessProcess a owl:Class ; rdfs:subClassOf :DomainConcept ;
+  rdfs:label "业务过程"@zh .
+
+:DeliveryProcess a owl:Class ; rdfs:subClassOf :BusinessProcess ;
+  rdfs:label "交付过程"@zh .
+
+:PlanningProcess a owl:Class ; rdfs:subClassOf :BusinessProcess ;
+  rdfs:label "计划过程"@zh .
+
+:ProductionProcess a owl:Class ; rdfs:subClassOf :BusinessProcess ;
+  rdfs:label "生产过程"@zh .
+
+:UtilizationProcess a owl:Class ; rdfs:subClassOf :BusinessProcess ;
+  rdfs:label "稼动过程"@zh .
+
+:ForecastProcess a owl:Class ; rdfs:subClassOf :BusinessProcess ;
+  rdfs:label "预测过程"@zh .
+
+:Measure a owl:Class ; rdfs:subClassOf :DomainConcept ;
+  owl:disjointWith :BusinessObject ;
+  rdfs:label "度量"@zh ;
+  skos:definition "业务过程上的可计算度量。"@zh .
+
+:QueryRule a owl:Class ; rdfs:subClassOf :DomainConcept ;
+  rdfs:label "查询规则"@zh .
+
+:QueryApart a owl:Class ; rdfs:subClassOf :QueryRule ;
+  owl:disjointWith :BusinessObject, :Measure ;
+  rdfs:label "分开查规则"@zh ;
+  skos:definition "两端度量不在同一取数入口时，拆成两次查询，再按共同的业务对象对齐。"@zh .
+
+:measuredIn a owl:ObjectProperty, owl:FunctionalProperty ;
+  rdfs:label "所属过程"@zh ;
+  rdfs:domain :Measure ; rdfs:range :BusinessProcess .
+
+:alignOn a owl:ObjectProperty ;
+  rdfs:label "可分组对象"@zh ;
+  skos:definition "度量可以按哪些业务对象分组。"@zh ;
+  rdfs:domain :Measure ; rdfs:range :BusinessObject .
+
+:first a owl:ObjectProperty, owl:FunctionalProperty ;
+  rdfs:label "先查"@zh ; rdfs:domain :QueryApart ; rdfs:range :Measure .
+
+:second a owl:ObjectProperty, owl:FunctionalProperty ;
+  rdfs:label "再查"@zh ; rdfs:domain :QueryApart ; rdfs:range :Measure .
+
+:bridge a owl:ObjectProperty, owl:FunctionalProperty ;
+  rdfs:label "桥维"@zh ; rdfs:domain :QueryApart ; rdfs:range :BusinessObject .
+
+:pattern a owl:DatatypeProperty, owl:FunctionalProperty ;
+  rdfs:label "对齐模式"@zh ; rdfs:domain :QueryApart ; rdfs:range xsd:string .
+
+:partOf a owl:ObjectProperty, owl:TransitiveProperty ;
+  rdfs:label "属于"@zh ;
+  rdfs:domain :BusinessObject ; rdfs:range :BusinessObject .
+
+:hasPart a owl:ObjectProperty ;
+  owl:inverseOf :partOf ;
+  rdfs:label "包含"@zh .
+
+:locatedIn a owl:ObjectProperty ;
+  rdfs:label "位于"@zh ;
+  rdfs:domain :Place ; rdfs:range :Place .
+
+:ofModel a owl:ObjectProperty ;
+  rdfs:label "所属机型"@zh ;
+  rdfs:domain :PartNumber ; rdfs:range :ProductModel .
+
+:involves a owl:ObjectProperty ;
+  rdfs:label "涉及对象"@zh ;
+  rdfs:domain :BusinessProcess ; rdfs:range :BusinessObject .
+
+:交付 a :DeliveryProcess, owl:NamedIndividual ;
+  rdfs:label "交付"@zh ;
+  skos:definition "销量、出货、开票及其达成。"@zh ;
+  :involves :月份, :BU, :客户, :料号, :尺寸 .
+
+:计划 a :PlanningProcess, owl:NamedIndividual ;
+  rdfs:label "计划"@zh ;
+  skos:definition "出货计划、PO、供应计划。"@zh ;
+  :involves :月份, :BU, :基地, :客户, :料号 .
+
+:生产 a :ProductionProcess, owl:NamedIndividual ;
+  rdfs:label "生产"@zh ;
+  skos:definition "制造投入产出。"@zh ;
+  :involves :月份, :基地, :工厂, :料号 .
+
+:稼动 a :UtilizationProcess, owl:NamedIndividual ;
+  rdfs:label "稼动"@zh ;
+  skos:definition "基地与 Site 稼动。"@zh ;
+  :involves :月份, :基地, :Site .
+
+:预测 a :ForecastProcess, owl:NamedIndividual ;
+  rdfs:label "预测"@zh ;
+  skos:definition "需求、销售预测及准确率。"@zh ;
+  :involves :月份, :BU, :客户, :料号, :尺寸 .
+
+:月份 a :TimePeriod, :BusinessObject, owl:NamedIndividual ;
+  rdfs:label "月份"@zh ;
+  skos:definition "按月汇总业务数量时使用的时间周期。"@zh .
+
+:BU a :Organization, :BusinessObject, owl:NamedIndividual ;
+  rdfs:label "BU"@zh ;
+  skos:definition "经营组织 BU。用编码识别，名称是它的属性。"@zh ;
+  :hasPart :SBU .
+
+:SBU a :Organization, :BusinessObject, owl:NamedIndividual ;
+  rdfs:label "SBU"@zh ;
+  skos:definition "BU 下面的经营组织。"@zh ;
+  :partOf :BU .
+
+:客户 a :Customer, :BusinessObject, owl:NamedIndividual ;
+  rdfs:label "客户"@zh ;
+  skos:altLabel "客户编号"@zh, "客户名称"@zh ;
+  skos:definition "购买或接受交付的客户。用编码识别，名称是它的属性。"@zh .
+
+:基地 a :Base, :BusinessObject, owl:NamedIndividual ;
+  rdfs:label "基地"@zh ;
+  skos:definition "生产或交付所在基地。用编码识别，名称是它的属性。"@zh .
+
+:Site a :SitePlace, :BusinessObject, owl:NamedIndividual ;
+  rdfs:label "Site"@zh ;
+  skos:definition "基地下面的生产地点。"@zh ;
+  :locatedIn :基地 .
+
+:工厂 a :Factory, :BusinessObject, owl:NamedIndividual ;
+  rdfs:label "工厂"@zh ;
+  skos:definition "问数时用来分组和下钻的工厂维度。它表示“工厂”这一层，不是某一座具体工厂。"@zh ;
+  :locatedIn :基地, :Site .
+
+:广州基地 a :Base, owl:NamedIndividual ;
+  rdfs:label "广州基地"@zh ;
+  skos:definition "教学设定中的一座具体基地。"@zh .
+
+:A工厂 a :Factory, owl:NamedIndividual ;
+  rdfs:label "A工厂"@zh ;
+  skos:definition "教学设定中的一座具体工厂。它是工厂类的一个成员。"@zh ;
+  :locatedIn :广州基地 .
+
+:机型号 a :ProductModel, :BusinessObject, owl:NamedIndividual ;
+  rdfs:label "机型号"@zh ;
+  skos:altLabel "Model Name"@en ;
+  skos:definition "产品机型。一个机型可以对应多个料号。"@zh .
+
+:料号 a :PartNumber, :BusinessObject, owl:NamedIndividual ;
+  rdfs:label "料号"@zh ;
+  skos:altLabel "Product ID"@en ;
+  skos:definition "产品料号。Product ID 与料号指同一个对象。"@zh ;
+  :ofModel :机型号 .
+
+:尺寸 a :ProductSize, :BusinessObject, owl:NamedIndividual ;
+  rdfs:label "尺寸"@zh ;
+  skos:altLabel "Product Size"@en ;
+  skos:definition "产品尺寸。口语里的 32 寸，编码里可能写成 315。"@zh .
+
+:实际销量 a :Measure, owl:NamedIndividual ;
+  rdfs:label "实际销量"@zh ;
+  skos:definition "客户实际买走、按销售口径确认的数量。它不等于已经出货的数量，也不等于已经开票的数量。"@zh ;
+  :measuredIn :交付 ;
+  :alignOn :月份, :BU, :客户, :料号, :尺寸 .
+
+:出货数量 a :Measure, owl:NamedIndividual ;
+  rdfs:label "出货数量"@zh ;
+  skos:definition "仓库实际发出去的数量。货已确认销售但尚未发出时，不计入出货数量。"@zh ;
+  :measuredIn :交付 ;
+  :alignOn :月份, :BU, :客户, :料号, :尺寸 .
+
+:开票销量 a :Measure, owl:NamedIndividual ;
+  rdfs:label "开票销量"@zh ;
+  skos:definition "已经开出发票的数量。货已出但尚未开票时，不计入开票销量。"@zh ;
+  :measuredIn :交付 ;
+  :alignOn :月份, :BU, :客户 .
+
+:客户预测数量 a :Measure, owl:NamedIndividual ;
+  rdfs:label "客户预测数量"@zh ;
+  skos:definition "客户事先报来的需求预测数量。"@zh ;
+  :measuredIn :预测 ;
+  :alignOn :月份, :BU, :客户, :料号, :尺寸 .
+
+:实际生产投入 a :Measure, owl:NamedIndividual ;
+  rdfs:label "实际生产投入"@zh ;
+  skos:definition "工厂实际投入生产的数量。"@zh ;
+  :measuredIn :生产 ;
+  :alignOn :月份, :工厂, :料号 .
+
+:实际生产产出 a :Measure, owl:NamedIndividual ;
+  rdfs:label "实际生产产出"@zh ;
+  skos:definition "工厂实际产出的数量。"@zh ;
+  :measuredIn :生产 ;
+  :alignOn :月份, :工厂, :料号 .
+
+:apart-cust-fcst-sales a :QueryApart, owl:NamedIndividual ;
+  rdfs:label "客户预测对实际销量"@zh ;
+  skos:definition "先查「客户预测数量」，再查「实际销量」，按「客户」对齐。"@zh ;
+  :first :客户预测数量 ;
+  :second :实际销量 ;
+  :bridge :客户 ;
+  :pattern "alignBoth" .
+
+:apart-mfg-io a :QueryApart, owl:NamedIndividual ;
+  rdfs:label "实际生产投入对产出"@zh ;
+  skos:definition "先查「实际生产投入」，再查「实际生产产出」，按「工厂」对齐。"@zh ;
+  :first :实际生产投入 ;
+  :second :实际生产产出 ;
+  :bridge :工厂 ;
+  :pattern "alignBoth" .

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <meta name="description" content="怎样构建本体：供应链笔记 · 供应链教学笔记">
+  <title>第 4 篇　业务对象：客户、料号、基地、工厂、月份 · 怎样构建本体：供应链笔记</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#content">跳到正文</a>
+  <div class="layout">
+    <nav aria-label="笔记目录" class="sidebar"><a class="nav-home" href="index.html">怎样构建本体：供应链笔记<span>供应链教学笔记</span></a>
+<div class="nav-group">开篇</div>
+<a href="目录.html">目录</a>
+<a href="00-怎么用这些笔记.html">怎么用这些笔记</a>
+<div class="nav-group">第一组　先决定建什么</div>
+<a href="01-这个月销量多少.html">1　这个月销量多少</a>
+<a href="02-先写下必须能回答的问题.html">2　先写下必须能回答的问题</a>
+<a href="03-什么时候值得建本体.html">3　什么时候值得建本体</a>
+<div class="nav-group">第二组　找出领域里的东西</div>
+<a href="04-业务对象.html" aria-current="page">4　业务对象</a>
+<a href="05-业务过程.html">5　业务过程</a>
+<a href="06-度量不能合成一个销量.html">6　度量不能合成一个销量</a>
+<a href="07-名称和身份.html">7　名称和身份</a>
+<div class="nav-group">第三组　把约定写下来</div>
+<a href="08-类和个体.html">8　类和个体</a>
+<a href="09-关系与分组.html">9　关系与分组</a>
+<a href="10-三口径.html">10　三口径</a>
+<a href="11-分开查.html">11　分开查</a>
+<a href="22-层级关系.html">22　层级关系</a>
+<div class="nav-group">第四组　写成能检查的文件</div>
+<a href="12-三元组.html">12　三元组</a>
+<a href="13-用Turtle写本体.html">13　用 Turtle 写本体</a>
+<a href="14-定义标准名和别名.html">14　定义、标准名和别名</a>
+<a href="15-形状约束.html">15　形状约束</a>
+<div class="nav-group">第五组　接到数据上</div>
+<a href="16-标准名对到取数成员.html">16　标准名对到取数成员</a>
+<a href="17-别名收成标准名.html">17　别名收成标准名</a>
+<a href="18-三层对不上先查哪一层.html">18　三层对不上先查哪一层</a>
+<div class="nav-group">第六组　验收与交接</div>
+<a href="19-用问题检验本体.html">19　用问题检验本体</a>
+<a href="20-新增一个度量.html">20　新增一个度量</a>
+<a href="21-改口径与交接.html">21　改口径与交接</a>
+<div class="nav-group">附录</div>
+<a href="附录-练习参考.html">练习参考</a>
+<a href="附录-构建检查清单.html">构建检查清单</a>
+<a href="例子/说明.html">教学例子</a></nav>
+    <div class="mobile-tools">
+      <details>
+        <summary>目录</summary>
+        <nav class="sidebar" aria-label="笔记目录"><a class="nav-home" href="index.html">怎样构建本体：供应链笔记<span>供应链教学笔记</span></a>
+<div class="nav-group">开篇</div>
+<a href="目录.html">目录</a>
+<a href="00-怎么用这些笔记.html">怎么用这些笔记</a>
+<div class="nav-group">第一组　先决定建什么</div>
+<a href="01-这个月销量多少.html">1　这个月销量多少</a>
+<a href="02-先写下必须能回答的问题.html">2　先写下必须能回答的问题</a>
+<a href="03-什么时候值得建本体.html">3　什么时候值得建本体</a>
+<div class="nav-group">第二组　找出领域里的东西</div>
+<a href="04-业务对象.html" aria-current="page">4　业务对象</a>
+<a href="05-业务过程.html">5　业务过程</a>
+<a href="06-度量不能合成一个销量.html">6　度量不能合成一个销量</a>
+<a href="07-名称和身份.html">7　名称和身份</a>
+<div class="nav-group">第三组　把约定写下来</div>
+<a href="08-类和个体.html">8　类和个体</a>
+<a href="09-关系与分组.html">9　关系与分组</a>
+<a href="10-三口径.html">10　三口径</a>
+<a href="11-分开查.html">11　分开查</a>
+<a href="22-层级关系.html">22　层级关系</a>
+<div class="nav-group">第四组　写成能检查的文件</div>
+<a href="12-三元组.html">12　三元组</a>
+<a href="13-用Turtle写本体.html">13　用 Turtle 写本体</a>
+<a href="14-定义标准名和别名.html">14　定义、标准名和别名</a>
+<a href="15-形状约束.html">15　形状约束</a>
+<div class="nav-group">第五组　接到数据上</div>
+<a href="16-标准名对到取数成员.html">16　标准名对到取数成员</a>
+<a href="17-别名收成标准名.html">17　别名收成标准名</a>
+<a href="18-三层对不上先查哪一层.html">18　三层对不上先查哪一层</a>
+<div class="nav-group">第六组　验收与交接</div>
+<a href="19-用问题检验本体.html">19　用问题检验本体</a>
+<a href="20-新增一个度量.html">20　新增一个度量</a>
+<a href="21-改口径与交接.html">21　改口径与交接</a>
+<div class="nav-group">附录</div>
+<a href="附录-练习参考.html">练习参考</a>
+<a href="附录-构建检查清单.html">构建检查清单</a>
+<a href="例子/说明.html">教学例子</a></nav>
+      </details>
+      <a href="index.html">笔记首页</a>
+    </div>
+    <main id="content"><article><h1 id="4">第 4 篇　业务对象：客户、料号、基地、工厂、月份</h1>
+<h2 id="_1">这篇要会什么</h2>
+<p>能从一句问数里找出要单独识别的业务对象，并说明为什么名称不能代替编码。</p>
+<h2 id="_2">供应链里的一个场面</h2>
+<p>计划员改口问：“三月甲客户的实际销量，按料号分开看。”</p>
+<p>这句话里已经出现了几样必须分开登记的东西：</p>
+<ul>
+<li><strong>客户</strong>：甲客户。买货或接受交付的一方。</li>
+<li><strong>料号</strong>：P-100。具体卖出的是哪一种产品编号。</li>
+<li><strong>月份</strong>：2026 年 3 月。数量按哪一段时间汇总。</li>
+</ul>
+<p>如果再问“哪个基地、哪个工厂”，还会出现：</p>
+<ul>
+<li><strong>基地</strong>：生产或交付所在的基地。问数时它是一层分组对象。具体某一座基地，例如广州基地，要另作登记。</li>
+<li><strong>工厂</strong>：真正投入和产出的工厂。问数时它是一层分组对象。具体某一座工厂，例如 A工厂，要另作登记。</li>
+</ul>
+<p>这些可识别、也可拿来分组的东西，叫<strong>业务对象</strong>。问“按客户看”和问“按料号看”，得到的是两张不同的表。因为一行代表的对象不同。</p>
+<p>客户有编码，也有名称。名称会改，编码用来认定还是不是同一个客户。教学例子里规定：客户、基地、BU 都用编码识别，名称只是它们的属性。如果只登记名称，两个同名客户会被合成一个，一个客户改名后又会被当成两个。</p>
+<p>请对照<a href="例子/ontology.ttl.html">教学本体</a>里的这些标准名：<code>客户</code>、<code>料号</code>、<code>月份</code>、<code>基地</code>、<code>工厂</code>、<code>BU</code>、<code>尺寸</code>。</p>
+<h2 id="_3">动手步骤</h2>
+<ol>
+<li>写下问句：三月甲客户的实际销量，按料号分开看。</li>
+<li>圈出句子里的业务对象：月份、客户、料号。实际销量是度量，先不要把它算进对象。</li>
+<li>给每个对象写一句“用什么识别”：月份用年月，客户用客户编码，料号用料号编码。</li>
+<li>再写一句“名称放在哪里”：客户名称是客户的属性，不另建成一个客户。</li>
+<li>打开教学本体，找到 <code>:客户</code>、<code>:料号</code>、<code>:月份</code>，看它们的 <code>skos:definition</code> 有没有写清用什么识别。</li>
+</ol>
+<h2 id="_4">小练习</h2>
+<ol>
+<li>“按客户名称看销量”和“按客户看销量”，差在哪里？名称相同的两个客户会怎样？</li>
+<li>工厂和基地是不是同一个对象？三月实际销量按基地汇总，和按工厂汇总，为什么可能得到不同的行？</li>
+<li>把“P-100”只写成产品名称，不写料号。以后同名不同料的产品怎样分开？</li>
+</ol>
+<p>下一篇要把这些对象放回业务过程里。交付、计划、生产各自会碰到不同的对象。</p>
+<p><a href="03-什么时候值得建本体.html">第 3 篇</a> · <a href="目录.html">目录</a> · <a href="05-业务过程.html">第 5 篇</a></p></article>
+      <footer>袁梦伟、马金龙 · 广州启明致远 · 教学设定，不代表真实经营数据</footer>
+    </main>
+  </div>
+  <script>
+    const menu = document.querySelector(".mobile-tools details");
+    menu.addEventListener("click", e => {
+      if (e.target.closest("a")) menu.open = false;
+    });
+    menu.addEventListener("keydown", e => {
+      if (e.key === "Escape") {
+        menu.open = false;
+        menu.querySelector("summary").focus();
+      }
+    });
+  </script>
+</body>
+</html>

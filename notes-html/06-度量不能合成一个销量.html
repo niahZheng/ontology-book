@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <meta name="description" content="怎样构建本体：供应链笔记 · 供应链教学笔记">
+  <title>第 6 篇　度量：实际销量、出货数量、开票销量为什么不能合成一个“销量” · 怎样构建本体：供应链笔记</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#content">跳到正文</a>
+  <div class="layout">
+    <nav aria-label="笔记目录" class="sidebar"><a class="nav-home" href="index.html">怎样构建本体：供应链笔记<span>供应链教学笔记</span></a>
+<div class="nav-group">开篇</div>
+<a href="目录.html">目录</a>
+<a href="00-怎么用这些笔记.html">怎么用这些笔记</a>
+<div class="nav-group">第一组　先决定建什么</div>
+<a href="01-这个月销量多少.html">1　这个月销量多少</a>
+<a href="02-先写下必须能回答的问题.html">2　先写下必须能回答的问题</a>
+<a href="03-什么时候值得建本体.html">3　什么时候值得建本体</a>
+<div class="nav-group">第二组　找出领域里的东西</div>
+<a href="04-业务对象.html">4　业务对象</a>
+<a href="05-业务过程.html">5　业务过程</a>
+<a href="06-度量不能合成一个销量.html" aria-current="page">6　度量不能合成一个销量</a>
+<a href="07-名称和身份.html">7　名称和身份</a>
+<div class="nav-group">第三组　把约定写下来</div>
+<a href="08-类和个体.html">8　类和个体</a>
+<a href="09-关系与分组.html">9　关系与分组</a>
+<a href="10-三口径.html">10　三口径</a>
+<a href="11-分开查.html">11　分开查</a>
+<a href="22-层级关系.html">22　层级关系</a>
+<div class="nav-group">第四组　写成能检查的文件</div>
+<a href="12-三元组.html">12　三元组</a>
+<a href="13-用Turtle写本体.html">13　用 Turtle 写本体</a>
+<a href="14-定义标准名和别名.html">14　定义、标准名和别名</a>
+<a href="15-形状约束.html">15　形状约束</a>
+<div class="nav-group">第五组　接到数据上</div>
+<a href="16-标准名对到取数成员.html">16　标准名对到取数成员</a>
+<a href="17-别名收成标准名.html">17　别名收成标准名</a>
+<a href="18-三层对不上先查哪一层.html">18　三层对不上先查哪一层</a>
+<div class="nav-group">第六组　验收与交接</div>
+<a href="19-用问题检验本体.html">19　用问题检验本体</a>
+<a href="20-新增一个度量.html">20　新增一个度量</a>
+<a href="21-改口径与交接.html">21　改口径与交接</a>
+<div class="nav-group">附录</div>
+<a href="附录-练习参考.html">练习参考</a>
+<a href="附录-构建检查清单.html">构建检查清单</a>
+<a href="例子/说明.html">教学例子</a></nav>
+    <div class="mobile-tools">
+      <details>
+        <summary>目录</summary>
+        <nav class="sidebar" aria-label="笔记目录"><a class="nav-home" href="index.html">怎样构建本体：供应链笔记<span>供应链教学笔记</span></a>
+<div class="nav-group">开篇</div>
+<a href="目录.html">目录</a>
+<a href="00-怎么用这些笔记.html">怎么用这些笔记</a>
+<div class="nav-group">第一组　先决定建什么</div>
+<a href="01-这个月销量多少.html">1　这个月销量多少</a>
+<a href="02-先写下必须能回答的问题.html">2　先写下必须能回答的问题</a>
+<a href="03-什么时候值得建本体.html">3　什么时候值得建本体</a>
+<div class="nav-group">第二组　找出领域里的东西</div>
+<a href="04-业务对象.html">4　业务对象</a>
+<a href="05-业务过程.html">5　业务过程</a>
+<a href="06-度量不能合成一个销量.html" aria-current="page">6　度量不能合成一个销量</a>
+<a href="07-名称和身份.html">7　名称和身份</a>
+<div class="nav-group">第三组　把约定写下来</div>
+<a href="08-类和个体.html">8　类和个体</a>
+<a href="09-关系与分组.html">9　关系与分组</a>
+<a href="10-三口径.html">10　三口径</a>
+<a href="11-分开查.html">11　分开查</a>
+<a href="22-层级关系.html">22　层级关系</a>
+<div class="nav-group">第四组　写成能检查的文件</div>
+<a href="12-三元组.html">12　三元组</a>
+<a href="13-用Turtle写本体.html">13　用 Turtle 写本体</a>
+<a href="14-定义标准名和别名.html">14　定义、标准名和别名</a>
+<a href="15-形状约束.html">15　形状约束</a>
+<div class="nav-group">第五组　接到数据上</div>
+<a href="16-标准名对到取数成员.html">16　标准名对到取数成员</a>
+<a href="17-别名收成标准名.html">17　别名收成标准名</a>
+<a href="18-三层对不上先查哪一层.html">18　三层对不上先查哪一层</a>
+<div class="nav-group">第六组　验收与交接</div>
+<a href="19-用问题检验本体.html">19　用问题检验本体</a>
+<a href="20-新增一个度量.html">20　新增一个度量</a>
+<a href="21-改口径与交接.html">21　改口径与交接</a>
+<div class="nav-group">附录</div>
+<a href="附录-练习参考.html">练习参考</a>
+<a href="附录-构建检查清单.html">构建检查清单</a>
+<a href="例子/说明.html">教学例子</a></nav>
+      </details>
+      <a href="index.html">笔记首页</a>
+    </div>
+    <main id="content"><article><h1 id="6">第 6 篇　度量：实际销量、出货数量、开票销量为什么不能合成一个“销量”</h1>
+<h2 id="_1">这篇要会什么</h2>
+<p>能把一个业务过程上的可计算数量登记成独立度量，并写出它和邻近口径的差别。</p>
+<h2 id="_2">供应链里的一个场面</h2>
+<p><strong>度量</strong>是业务过程上可以计算的数量或比率。实际销量是一个度量，出货数量是另一个度量。它们都属于交付，却不是同一个度量。</p>
+<p>请再看三月教学记录：</p>
+<table>
+<thead>
+<tr>
+<th>标准名</th>
+<th>三月片数</th>
+<th>计入的条件</th>
+<th>不计入的情形</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>实际销量</td>
+<td>1200</td>
+<td>已按销售口径确认</td>
+<td>只是报了预测、还没确认销售</td>
+</tr>
+<tr>
+<td>出货数量</td>
+<td>1100</td>
+<td>仓库已经发出</td>
+<td>已确认销售、尚未发出</td>
+</tr>
+<tr>
+<td>开票销量</td>
+<td>980</td>
+<td>已经开出发票</td>
+<td>已出货、尚未开票</td>
+</tr>
+</tbody>
+</table>
+<p>如果本体里只建一个叫“销量”的度量，程序每次都只能取出一个数。销售确认、出货、开票这三件事先被抹平了。后面无论怎么改查询，都补不回被抹掉的区别。</p>
+<p>所以构建时要遵守一条很具体的规矩：<strong>一个口径，一个标准名，一个度量。</strong> 口语里的“销量”可以留作别名或待澄清的短词，不能直接当成度量的标准名。</p>
+<p>教学本体里，<code>:实际销量</code> 的定义写成：</p>
+<blockquote>
+<p>客户实际买走、按销售口径确认的数量。它不等于已经出货的数量，也不等于已经开票的数量。</p>
+</blockquote>
+<p>这样写，是为了让后来的人能判断一个数该不该算进去。如果定义只重复“度量实际销量”，接手的人仍然不知道 1100 能不能算进实际销量。</p>
+<h2 id="_3">动手步骤</h2>
+<ol>
+<li>为实际销量、出货数量、开票销量各写一张卡片。</li>
+<li>每张卡片写四行：标准名、所属过程、计入条件、不计入的情形。</li>
+<li>用三月记录检查：1200 只能填进实际销量卡片，1100 只能填进出货数量卡片，980 只能填进开票销量卡片。</li>
+<li>打开教学本体，核对三个度量是不是三个不同的个体。</li>
+<li>如果看到某个定义只重复了名字，把它改写成能判断计入条件的句子。</li>
+</ol>
+<h2 id="_4">小练习</h2>
+<ol>
+<li>已确认销售 1200 片，其中 100 片尚未出货。这 100 片应计入哪个度量，不应计入哪个度量？</li>
+<li>为什么“销量”适合放进待澄清的短词，不适合直接当作度量标准名？</li>
+<li>开票销量三月是 980 片。能不能用实际销量 1200 片代替它去回答财务的问题？缺的是计算，还是口径？</li>
+</ol>
+<p>下一篇处理名称和身份。料号和 Product ID 是不是同一个对象，裸写 <code>315</code> 时又为什么可能对上好几个对象。</p>
+<p><a href="05-业务过程.html">第 5 篇</a> · <a href="目录.html">目录</a> · <a href="07-名称和身份.html">第 7 篇</a></p></article>
+      <footer>袁梦伟、马金龙 · 广州启明致远 · 教学设定，不代表真实经营数据</footer>
+    </main>
+  </div>
+  <script>
+    const menu = document.querySelector(".mobile-tools details");
+    menu.addEventListener("click", e => {
+      if (e.target.closest("a")) menu.open = false;
+    });
+    menu.addEventListener("keydown", e => {
+      if (e.key === "Escape") {
+        menu.open = false;
+        menu.querySelector("summary").focus();
+      }
+    });
+  </script>
+</body>
+</html>

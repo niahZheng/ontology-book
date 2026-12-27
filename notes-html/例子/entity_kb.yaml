@@ -1,0 +1,55 @@
+# 教学用别名表。问句先收成标准名，再去交换表取数。
+
+entities:
+- kind: metric
+  name: 实际销量
+  aliases:
+  - 当月实际销量
+  - 客户销量
+- kind: metric
+  name: 出货数量
+  aliases:
+  - 出货量
+  - 发货量
+  - 出货
+- kind: metric
+  name: 开票销量
+  aliases: []
+- kind: metric
+  name: 客户预测数量
+  aliases:
+  - 客户预测
+- kind: dimension
+  name: 客户
+  aliases:
+  - 客户名
+- kind: dimension
+  name: 料号
+  aliases: []
+- kind: dimension
+  name: Product ID
+  aliases: []
+- kind: dimension
+  name: 尺寸
+  aliases: []
+  values:
+  - colloquial: "32"
+    diagonal: "31.5"
+    code_segments: ["315"]
+- kind: dimension
+  name: 机型号
+  aliases:
+  - 机种
+  - 产品
+
+ambiguity:
+  rules:
+  - id: sale_qty
+    fragments:
+    - 销量
+    - 销售量
+    candidates:
+    - 实际销量
+    - 出货数量
+    - 开票销量
+    message: 「{fragment}」对应多个指标口径，请选择要查询的指标。

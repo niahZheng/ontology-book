@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <meta name="description" content="怎样构建本体：供应链笔记 · 供应链教学笔记">
+  <title>第 13 篇　用 Turtle 写下类、个体和关系 · 怎样构建本体：供应链笔记</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#content">跳到正文</a>
+  <div class="layout">
+    <nav aria-label="笔记目录" class="sidebar"><a class="nav-home" href="index.html">怎样构建本体：供应链笔记<span>供应链教学笔记</span></a>
+<div class="nav-group">开篇</div>
+<a href="目录.html">目录</a>
+<a href="00-怎么用这些笔记.html">怎么用这些笔记</a>
+<div class="nav-group">第一组　先决定建什么</div>
+<a href="01-这个月销量多少.html">1　这个月销量多少</a>
+<a href="02-先写下必须能回答的问题.html">2　先写下必须能回答的问题</a>
+<a href="03-什么时候值得建本体.html">3　什么时候值得建本体</a>
+<div class="nav-group">第二组　找出领域里的东西</div>
+<a href="04-业务对象.html">4　业务对象</a>
+<a href="05-业务过程.html">5　业务过程</a>
+<a href="06-度量不能合成一个销量.html">6　度量不能合成一个销量</a>
+<a href="07-名称和身份.html">7　名称和身份</a>
+<div class="nav-group">第三组　把约定写下来</div>
+<a href="08-类和个体.html">8　类和个体</a>
+<a href="09-关系与分组.html">9　关系与分组</a>
+<a href="10-三口径.html">10　三口径</a>
+<a href="11-分开查.html">11　分开查</a>
+<a href="22-层级关系.html">22　层级关系</a>
+<div class="nav-group">第四组　写成能检查的文件</div>
+<a href="12-三元组.html">12　三元组</a>
+<a href="13-用Turtle写本体.html" aria-current="page">13　用 Turtle 写本体</a>
+<a href="14-定义标准名和别名.html">14　定义、标准名和别名</a>
+<a href="15-形状约束.html">15　形状约束</a>
+<div class="nav-group">第五组　接到数据上</div>
+<a href="16-标准名对到取数成员.html">16　标准名对到取数成员</a>
+<a href="17-别名收成标准名.html">17　别名收成标准名</a>
+<a href="18-三层对不上先查哪一层.html">18　三层对不上先查哪一层</a>
+<div class="nav-group">第六组　验收与交接</div>
+<a href="19-用问题检验本体.html">19　用问题检验本体</a>
+<a href="20-新增一个度量.html">20　新增一个度量</a>
+<a href="21-改口径与交接.html">21　改口径与交接</a>
+<div class="nav-group">附录</div>
+<a href="附录-练习参考.html">练习参考</a>
+<a href="附录-构建检查清单.html">构建检查清单</a>
+<a href="例子/说明.html">教学例子</a></nav>
+    <div class="mobile-tools">
+      <details>
+        <summary>目录</summary>
+        <nav class="sidebar" aria-label="笔记目录"><a class="nav-home" href="index.html">怎样构建本体：供应链笔记<span>供应链教学笔记</span></a>
+<div class="nav-group">开篇</div>
+<a href="目录.html">目录</a>
+<a href="00-怎么用这些笔记.html">怎么用这些笔记</a>
+<div class="nav-group">第一组　先决定建什么</div>
+<a href="01-这个月销量多少.html">1　这个月销量多少</a>
+<a href="02-先写下必须能回答的问题.html">2　先写下必须能回答的问题</a>
+<a href="03-什么时候值得建本体.html">3　什么时候值得建本体</a>
+<div class="nav-group">第二组　找出领域里的东西</div>
+<a href="04-业务对象.html">4　业务对象</a>
+<a href="05-业务过程.html">5　业务过程</a>
+<a href="06-度量不能合成一个销量.html">6　度量不能合成一个销量</a>
+<a href="07-名称和身份.html">7　名称和身份</a>
+<div class="nav-group">第三组　把约定写下来</div>
+<a href="08-类和个体.html">8　类和个体</a>
+<a href="09-关系与分组.html">9　关系与分组</a>
+<a href="10-三口径.html">10　三口径</a>
+<a href="11-分开查.html">11　分开查</a>
+<a href="22-层级关系.html">22　层级关系</a>
+<div class="nav-group">第四组　写成能检查的文件</div>
+<a href="12-三元组.html">12　三元组</a>
+<a href="13-用Turtle写本体.html" aria-current="page">13　用 Turtle 写本体</a>
+<a href="14-定义标准名和别名.html">14　定义、标准名和别名</a>
+<a href="15-形状约束.html">15　形状约束</a>
+<div class="nav-group">第五组　接到数据上</div>
+<a href="16-标准名对到取数成员.html">16　标准名对到取数成员</a>
+<a href="17-别名收成标准名.html">17　别名收成标准名</a>
+<a href="18-三层对不上先查哪一层.html">18　三层对不上先查哪一层</a>
+<div class="nav-group">第六组　验收与交接</div>
+<a href="19-用问题检验本体.html">19　用问题检验本体</a>
+<a href="20-新增一个度量.html">20　新增一个度量</a>
+<a href="21-改口径与交接.html">21　改口径与交接</a>
+<div class="nav-group">附录</div>
+<a href="附录-练习参考.html">练习参考</a>
+<a href="附录-构建检查清单.html">构建检查清单</a>
+<a href="例子/说明.html">教学例子</a></nav>
+      </details>
+      <a href="index.html">笔记首页</a>
+    </div>
+    <main id="content"><article><h1 id="13-turtle">第 13 篇　用 Turtle 写下类、个体和关系</h1>
+<h2 id="_1">这篇要会什么</h2>
+<p>能读懂教学本体里的一段 Turtle，并按同样格式补上一个度量的类型、所属过程和可分组对象。</p>
+<h2 id="_2">供应链里的一个场面</h2>
+<p><strong>Turtle</strong> 是一种把三元组写成文本的格式。教学本体 <a href="例子/ontology.ttl.html"><code>例子/ontology.ttl</code></a> 就是用这种格式写的。</p>
+<p>先看文件开头的前缀：</p>
+<pre><code class="language-turtle">@prefix : &lt;http://isc.askdata.local/ontology#&gt; .
+@prefix owl: &lt;http://www.w3.org/2002/07/owl#&gt; .
+</code></pre>
+<p><code>:实际销量</code> 是缩写，完整名字是 <code>http://isc.askdata.local/ontology#实际销量</code>。前缀只是为了少写长名字。同一个对象在各文件里要用同一个标准名。</p>
+<p>再看实际销量怎样登记：</p>
+<pre><code class="language-turtle">:实际销量 a :Measure, owl:NamedIndividual ;
+  rdfs:label &quot;实际销量&quot;@zh ;
+  skos:definition &quot;客户实际买走、按销售口径确认的数量。它不等于已经出货的数量，也不等于已经开票的数量。&quot;@zh ;
+  :measuredIn :交付 ;
+  :alignOn :月份, :BU, :客户, :料号, :尺寸 .
+</code></pre>
+<p>逐行读：</p>
+<ol>
+<li><code>a :Measure, owl:NamedIndividual</code>：它是一个度量，也是一个具名个体。少写 <code>owl:NamedIndividual</code>，有的登记程序会当它没登记。</li>
+<li><code>rdfs:label</code>：给人看的标准名。</li>
+<li><code>skos:definition</code>：给人判断口径的定义。</li>
+<li><code>:measuredIn :交付</code>：所属过程。</li>
+<li><code>:alignOn ...</code>：可以按哪些对象分组。</li>
+</ol>
+<p>类的写法类似，只是类型写成 <code>owl:Class</code>，并用 <code>rdfs:subClassOf</code> 挂到上位类下面。例如 <code>:Customer</code> 是业务对象的子类。</p>
+<h2 id="_3">动手步骤</h2>
+<ol>
+<li>打开教学本体，找到 <code>:出货数量</code>。</li>
+<li>按实际销量的五行，把出货数量也读一遍。</li>
+<li>在纸上为“出货数量”重写这五行。定义要写清：仓库实际发出去的数量。</li>
+<li>检查有没有写 <code>owl:NamedIndividual</code>。</li>
+<li>检查 <code>:measuredIn</code> 是否指向 <code>:交付</code>，<code>:alignOn</code> 是否包含 <code>:客户</code> 和 <code>:料号</code>。</li>
+</ol>
+<p>本篇先要求会读、会照着写。真正改文件前，先在纸上写对。</p>
+<h2 id="_4">小练习</h2>
+<ol>
+<li><code>:交付 a :DeliveryProcess, owl:NamedIndividual</code> 这句话在说交付是类，还是个体？</li>
+<li>为什么度量个体要同时写成 <code>:Measure</code> 和 <code>owl:NamedIndividual</code>？</li>
+<li>如果 <code>:alignOn</code> 后面写了 <code>:客户名称</code>，而模型规定名称只是客户的属性，错在哪里？</li>
+</ol>
+<p>下一篇把定义、标准名和别名分开写，避免三个位置互相顶替。</p>
+<p><a href="12-三元组.html">第 12 篇</a> · <a href="目录.html">目录</a> · <a href="14-定义标准名和别名.html">第 14 篇</a></p></article>
+      <footer>袁梦伟、马金龙 · 广州启明致远 · 教学设定，不代表真实经营数据</footer>
+    </main>
+  </div>
+  <script>
+    const menu = document.querySelector(".mobile-tools details");
+    menu.addEventListener("click", e => {
+      if (e.target.closest("a")) menu.open = false;
+    });
+    menu.addEventListener("keydown", e => {
+      if (e.key === "Escape") {
+        menu.open = false;
+        menu.querySelector("summary").focus();
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+# 教学用形状约束。度量必须写明所属过程和可分组对象。
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix : <http://isc.askdata.local/ontology#> .
+
+:MeasureShape a sh:NodeShape ;
+  sh:name "度量" ;
+  sh:targetClass :Measure ;
+  sh:property [
+    sh:name "所属过程" ;
+    sh:path :measuredIn ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:class :BusinessProcess ;
+    sh:message "每个度量都要归属一个业务过程" ;
+  ] ;
+  sh:property [
+    sh:name "可以按什么分组" ;
+    sh:path :alignOn ;
+    sh:minCount 1 ;
+    sh:class :BusinessObject ;
+    sh:message "每个度量都要写明能按什么业务对象分组，例如月份、基地、客户" ;
+  ] .
+
+:QueryApartShape a sh:NodeShape ;
+  sh:name "分开查" ;
+  sh:targetClass :QueryApart ;
+  sh:property [
+    sh:name "先查" ;
+    sh:path :first ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:class :Measure ;
+    sh:message "分开查的第一个必须是已登记的度量" ;
+  ] ;
+  sh:property [
+    sh:name "再查" ;
+    sh:path :second ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:class :Measure ;
+    sh:message "分开查的第二个必须是已登记的度量" ;
+  ] ;
+  sh:property [
+    sh:name "用来对上行的分组" ;
+    sh:path :bridge ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:class :BusinessObject ;
+    sh:message "用来把两份结果对上的，必须是一个业务对象，例如基地或客户" ;
+  ] ;
+  sh:property [
+    sh:name "模式" ;
+    sh:path :pattern ;
+    sh:minCount 1 ;
+    sh:maxCount 1 ;
+    sh:in ( "alignBoth" "topWithMatch" ) ;
+    sh:message "分开查模式只能是 alignBoth 或 topWithMatch" ;
+  ] .

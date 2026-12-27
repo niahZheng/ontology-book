@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <meta name="description" content="怎样构建本体：供应链笔记 · 供应链教学笔记">
+  <title>第 17 篇　口语别名怎样收成标准名 · 怎样构建本体：供应链笔记</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#content">跳到正文</a>
+  <div class="layout">
+    <nav aria-label="笔记目录" class="sidebar"><a class="nav-home" href="index.html">怎样构建本体：供应链笔记<span>供应链教学笔记</span></a>
+<div class="nav-group">开篇</div>
+<a href="目录.html">目录</a>
+<a href="00-怎么用这些笔记.html">怎么用这些笔记</a>
+<div class="nav-group">第一组　先决定建什么</div>
+<a href="01-这个月销量多少.html">1　这个月销量多少</a>
+<a href="02-先写下必须能回答的问题.html">2　先写下必须能回答的问题</a>
+<a href="03-什么时候值得建本体.html">3　什么时候值得建本体</a>
+<div class="nav-group">第二组　找出领域里的东西</div>
+<a href="04-业务对象.html">4　业务对象</a>
+<a href="05-业务过程.html">5　业务过程</a>
+<a href="06-度量不能合成一个销量.html">6　度量不能合成一个销量</a>
+<a href="07-名称和身份.html">7　名称和身份</a>
+<div class="nav-group">第三组　把约定写下来</div>
+<a href="08-类和个体.html">8　类和个体</a>
+<a href="09-关系与分组.html">9　关系与分组</a>
+<a href="10-三口径.html">10　三口径</a>
+<a href="11-分开查.html">11　分开查</a>
+<a href="22-层级关系.html">22　层级关系</a>
+<div class="nav-group">第四组　写成能检查的文件</div>
+<a href="12-三元组.html">12　三元组</a>
+<a href="13-用Turtle写本体.html">13　用 Turtle 写本体</a>
+<a href="14-定义标准名和别名.html">14　定义、标准名和别名</a>
+<a href="15-形状约束.html">15　形状约束</a>
+<div class="nav-group">第五组　接到数据上</div>
+<a href="16-标准名对到取数成员.html">16　标准名对到取数成员</a>
+<a href="17-别名收成标准名.html" aria-current="page">17　别名收成标准名</a>
+<a href="18-三层对不上先查哪一层.html">18　三层对不上先查哪一层</a>
+<div class="nav-group">第六组　验收与交接</div>
+<a href="19-用问题检验本体.html">19　用问题检验本体</a>
+<a href="20-新增一个度量.html">20　新增一个度量</a>
+<a href="21-改口径与交接.html">21　改口径与交接</a>
+<div class="nav-group">附录</div>
+<a href="附录-练习参考.html">练习参考</a>
+<a href="附录-构建检查清单.html">构建检查清单</a>
+<a href="例子/说明.html">教学例子</a></nav>
+    <div class="mobile-tools">
+      <details>
+        <summary>目录</summary>
+        <nav class="sidebar" aria-label="笔记目录"><a class="nav-home" href="index.html">怎样构建本体：供应链笔记<span>供应链教学笔记</span></a>
+<div class="nav-group">开篇</div>
+<a href="目录.html">目录</a>
+<a href="00-怎么用这些笔记.html">怎么用这些笔记</a>
+<div class="nav-group">第一组　先决定建什么</div>
+<a href="01-这个月销量多少.html">1　这个月销量多少</a>
+<a href="02-先写下必须能回答的问题.html">2　先写下必须能回答的问题</a>
+<a href="03-什么时候值得建本体.html">3　什么时候值得建本体</a>
+<div class="nav-group">第二组　找出领域里的东西</div>
+<a href="04-业务对象.html">4　业务对象</a>
+<a href="05-业务过程.html">5　业务过程</a>
+<a href="06-度量不能合成一个销量.html">6　度量不能合成一个销量</a>
+<a href="07-名称和身份.html">7　名称和身份</a>
+<div class="nav-group">第三组　把约定写下来</div>
+<a href="08-类和个体.html">8　类和个体</a>
+<a href="09-关系与分组.html">9　关系与分组</a>
+<a href="10-三口径.html">10　三口径</a>
+<a href="11-分开查.html">11　分开查</a>
+<a href="22-层级关系.html">22　层级关系</a>
+<div class="nav-group">第四组　写成能检查的文件</div>
+<a href="12-三元组.html">12　三元组</a>
+<a href="13-用Turtle写本体.html">13　用 Turtle 写本体</a>
+<a href="14-定义标准名和别名.html">14　定义、标准名和别名</a>
+<a href="15-形状约束.html">15　形状约束</a>
+<div class="nav-group">第五组　接到数据上</div>
+<a href="16-标准名对到取数成员.html">16　标准名对到取数成员</a>
+<a href="17-别名收成标准名.html" aria-current="page">17　别名收成标准名</a>
+<a href="18-三层对不上先查哪一层.html">18　三层对不上先查哪一层</a>
+<div class="nav-group">第六组　验收与交接</div>
+<a href="19-用问题检验本体.html">19　用问题检验本体</a>
+<a href="20-新增一个度量.html">20　新增一个度量</a>
+<a href="21-改口径与交接.html">21　改口径与交接</a>
+<div class="nav-group">附录</div>
+<a href="附录-练习参考.html">练习参考</a>
+<a href="附录-构建检查清单.html">构建检查清单</a>
+<a href="例子/说明.html">教学例子</a></nav>
+      </details>
+      <a href="index.html">笔记首页</a>
+    </div>
+    <main id="content"><article><h1 id="17">第 17 篇　口语别名怎样收成标准名</h1>
+<h2 id="_1">这篇要会什么</h2>
+<p>能把一句口语问话先收成标准名，遇到一个短词对应多个口径时先澄清，再去交换表取数。</p>
+<h2 id="_2">供应链里的一个场面</h2>
+<p>用户很少直接说标准名。他们会说：</p>
+<ul>
+<li>“客户销量多少”</li>
+<li>“发货量多少”</li>
+<li>“这个月销量多少”</li>
+</ul>
+<p>教学别名表规定：</p>
+<table>
+<thead>
+<tr>
+<th>口语</th>
+<th>收成哪个标准名</th>
+<th>能不能直接取数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>客户销量</td>
+<td>实际销量</td>
+<td>能。别名已经指向唯一标准名</td>
+</tr>
+<tr>
+<td>发货量</td>
+<td>出货数量</td>
+<td>能。别名已经指向唯一标准名</td>
+</tr>
+<tr>
+<td>销量</td>
+<td>实际销量、出货数量、开票销量</td>
+<td>不能。先请用户选定口径</td>
+</tr>
+</tbody>
+</table>
+<p>前两句可以收口。第三句必须停下来。因为“销量”在歧义规则 <code>sale_qty</code> 里对应三个候选。这时如果系统自己挑一个数，就会回到第 1 篇的错误：三个有根据的数被偷换成一个。</p>
+<p>收口的顺序是：</p>
+<ol>
+<li>先看是不是标准名。</li>
+<li>再看是不是唯一别名。</li>
+<li>如果是歧义短词，列出候选标准名，请人选定。</li>
+<li>标准名唯一以后，才去交换表找取数成员。</li>
+</ol>
+<p>别名只挂在标准名下面。不要为每个别名再建一个度量。</p>
+<h2 id="_3">动手步骤</h2>
+<ol>
+<li>打开教学别名表，找到实际销量和出货数量的别名。</li>
+<li>把“客户销量”收成实际销量。</li>
+<li>把“发货量”收成出货数量。</li>
+<li>看到“销量”时停住，列出三个候选。</li>
+<li>选定出货数量以后，再到交换表找出 <code>total_ship_pcs</code>。</li>
+<li>把这五步写成一张给同事看的顺序单。</li>
+</ol>
+<h2 id="_4">小练习</h2>
+<ol>
+<li>“出货”在教学别名表里是出货数量的别名。它和“销量”有什么不同？</li>
+<li>用户先说“销量”，随后改口说“我要出货数量”。现在能不能取数？</li>
+<li>如果把“销量”直接登记成实际销量的别名，财务问开票时可能出现什么错？</li>
+</ol>
+<p>下一篇处理三层对不上。本体、交换表、取数成员各说各话时，先查哪一层。</p>
+<p><a href="16-标准名对到取数成员.html">第 16 篇</a> · <a href="目录.html">目录</a> · <a href="18-三层对不上先查哪一层.html">第 18 篇</a></p></article>
+      <footer>袁梦伟、马金龙 · 广州启明致远 · 教学设定，不代表真实经营数据</footer>
+    </main>
+  </div>
+  <script>
+    const menu = document.querySelector(".mobile-tools details");
+    menu.addEventListener("click", e => {
+      if (e.target.closest("a")) menu.open = false;
+    });
+    menu.addEventListener("keydown", e => {
+      if (e.key === "Escape") {
+        menu.open = false;
+        menu.querySelector("summary").focus();
+      }
+    });
+  </script>
+</body>
+</html>

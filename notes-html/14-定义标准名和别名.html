@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <meta name="description" content="怎样构建本体：供应链笔记 · 供应链教学笔记">
+  <title>第 14 篇　定义、标准名、别名分别写在哪里 · 怎样构建本体：供应链笔记</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#content">跳到正文</a>
+  <div class="layout">
+    <nav aria-label="笔记目录" class="sidebar"><a class="nav-home" href="index.html">怎样构建本体：供应链笔记<span>供应链教学笔记</span></a>
+<div class="nav-group">开篇</div>
+<a href="目录.html">目录</a>
+<a href="00-怎么用这些笔记.html">怎么用这些笔记</a>
+<div class="nav-group">第一组　先决定建什么</div>
+<a href="01-这个月销量多少.html">1　这个月销量多少</a>
+<a href="02-先写下必须能回答的问题.html">2　先写下必须能回答的问题</a>
+<a href="03-什么时候值得建本体.html">3　什么时候值得建本体</a>
+<div class="nav-group">第二组　找出领域里的东西</div>
+<a href="04-业务对象.html">4　业务对象</a>
+<a href="05-业务过程.html">5　业务过程</a>
+<a href="06-度量不能合成一个销量.html">6　度量不能合成一个销量</a>
+<a href="07-名称和身份.html">7　名称和身份</a>
+<div class="nav-group">第三组　把约定写下来</div>
+<a href="08-类和个体.html">8　类和个体</a>
+<a href="09-关系与分组.html">9　关系与分组</a>
+<a href="10-三口径.html">10　三口径</a>
+<a href="11-分开查.html">11　分开查</a>
+<a href="22-层级关系.html">22　层级关系</a>
+<div class="nav-group">第四组　写成能检查的文件</div>
+<a href="12-三元组.html">12　三元组</a>
+<a href="13-用Turtle写本体.html">13　用 Turtle 写本体</a>
+<a href="14-定义标准名和别名.html" aria-current="page">14　定义、标准名和别名</a>
+<a href="15-形状约束.html">15　形状约束</a>
+<div class="nav-group">第五组　接到数据上</div>
+<a href="16-标准名对到取数成员.html">16　标准名对到取数成员</a>
+<a href="17-别名收成标准名.html">17　别名收成标准名</a>
+<a href="18-三层对不上先查哪一层.html">18　三层对不上先查哪一层</a>
+<div class="nav-group">第六组　验收与交接</div>
+<a href="19-用问题检验本体.html">19　用问题检验本体</a>
+<a href="20-新增一个度量.html">20　新增一个度量</a>
+<a href="21-改口径与交接.html">21　改口径与交接</a>
+<div class="nav-group">附录</div>
+<a href="附录-练习参考.html">练习参考</a>
+<a href="附录-构建检查清单.html">构建检查清单</a>
+<a href="例子/说明.html">教学例子</a></nav>
+    <div class="mobile-tools">
+      <details>
+        <summary>目录</summary>
+        <nav class="sidebar" aria-label="笔记目录"><a class="nav-home" href="index.html">怎样构建本体：供应链笔记<span>供应链教学笔记</span></a>
+<div class="nav-group">开篇</div>
+<a href="目录.html">目录</a>
+<a href="00-怎么用这些笔记.html">怎么用这些笔记</a>
+<div class="nav-group">第一组　先决定建什么</div>
+<a href="01-这个月销量多少.html">1　这个月销量多少</a>
+<a href="02-先写下必须能回答的问题.html">2　先写下必须能回答的问题</a>
+<a href="03-什么时候值得建本体.html">3　什么时候值得建本体</a>
+<div class="nav-group">第二组　找出领域里的东西</div>
+<a href="04-业务对象.html">4　业务对象</a>
+<a href="05-业务过程.html">5　业务过程</a>
+<a href="06-度量不能合成一个销量.html">6　度量不能合成一个销量</a>
+<a href="07-名称和身份.html">7　名称和身份</a>
+<div class="nav-group">第三组　把约定写下来</div>
+<a href="08-类和个体.html">8　类和个体</a>
+<a href="09-关系与分组.html">9　关系与分组</a>
+<a href="10-三口径.html">10　三口径</a>
+<a href="11-分开查.html">11　分开查</a>
+<a href="22-层级关系.html">22　层级关系</a>
+<div class="nav-group">第四组　写成能检查的文件</div>
+<a href="12-三元组.html">12　三元组</a>
+<a href="13-用Turtle写本体.html">13　用 Turtle 写本体</a>
+<a href="14-定义标准名和别名.html" aria-current="page">14　定义、标准名和别名</a>
+<a href="15-形状约束.html">15　形状约束</a>
+<div class="nav-group">第五组　接到数据上</div>
+<a href="16-标准名对到取数成员.html">16　标准名对到取数成员</a>
+<a href="17-别名收成标准名.html">17　别名收成标准名</a>
+<a href="18-三层对不上先查哪一层.html">18　三层对不上先查哪一层</a>
+<div class="nav-group">第六组　验收与交接</div>
+<a href="19-用问题检验本体.html">19　用问题检验本体</a>
+<a href="20-新增一个度量.html">20　新增一个度量</a>
+<a href="21-改口径与交接.html">21　改口径与交接</a>
+<div class="nav-group">附录</div>
+<a href="附录-练习参考.html">练习参考</a>
+<a href="附录-构建检查清单.html">构建检查清单</a>
+<a href="例子/说明.html">教学例子</a></nav>
+      </details>
+      <a href="index.html">笔记首页</a>
+    </div>
+    <main id="content"><article><h1 id="14">第 14 篇　定义、标准名、别名分别写在哪里</h1>
+<h2 id="_1">这篇要会什么</h2>
+<p>能把一个概念的标准名、别名和定义分开写下，并判断一条定义能不能用来决定某个数该不该算进去。</p>
+<h2 id="_2">供应链里的一个场面</h2>
+<p>同一个概念，至少有三处不能混：</p>
+<table>
+<thead>
+<tr>
+<th>要写的东西</th>
+<th>写在哪里</th>
+<th>实际销量的例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>标准名</td>
+<td><code>rdfs:label</code>，以及各文件共用的名字</td>
+<td>实际销量</td>
+</tr>
+<tr>
+<td>别名</td>
+<td><code>skos:altLabel</code>，以及别名表</td>
+<td>当月实际销量、客户销量</td>
+</tr>
+<tr>
+<td>定义</td>
+<td><code>skos:definition</code></td>
+<td>客户实际买走、按销售口径确认的数量……</td>
+</tr>
+</tbody>
+</table>
+<p><strong>标准名</strong>是各文件共同承认的名字。本体、交换表、别名表都用它。<br>
+<strong>别名</strong>是人可能说出口的其他叫法。它帮助收口，不另建一个概念。<br>
+<strong>定义</strong>说明这个概念在什么条件下成立。它要能拿来判断一条记录算不算进来。</p>
+<p>原模板里，<code>:实际销量</code> 的定义曾写成“度量「实际销量」”。这句话只重复了名字，没有说出它和出货数量、开票销量差在哪里。教学本体把它改成了能判断口径的句子。构建时请按教学本体这种写法，不要按“定义等于名字”的写法。</p>
+<p>料号的别名是 Product ID。客户的别名可以包括客户编号、客户名称。名称是属性，别名是叫法，两件事不要写成同一个位置。</p>
+<h2 id="_3">动手步骤</h2>
+<ol>
+<li>给实际销量写下标准名、两个别名、一句定义。</li>
+<li>给出货数量做同样三件事。别名可用“出货量”“发货量”。</li>
+<li>给料号写下标准名、别名 Product ID、一句定义。</li>
+<li>检查三份文件是否都使用同一个标准名：本体、交换表、别名表。</li>
+<li>拿三月那笔 1100 片出货，用你写的实际销量定义判断：它能不能算进实际销量。</li>
+</ol>
+<h2 id="_4">小练习</h2>
+<ol>
+<li>定义写成“度量出货数量”，为什么不够？</li>
+<li>“客户销量”应登记成新度量，还是实际销量的别名？依据是什么？</li>
+<li>如果交换表写“实际销量”，本体却写成“销售数量”，后面取数时会先在哪一步对不上？</li>
+</ol>
+<p>下一篇用形状约束检查。度量缺了所属过程，文件应怎样报错。</p>
+<p><a href="13-用Turtle写本体.html">第 13 篇</a> · <a href="目录.html">目录</a> · <a href="15-形状约束.html">第 15 篇</a></p></article>
+      <footer>袁梦伟、马金龙 · 广州启明致远 · 教学设定，不代表真实经营数据</footer>
+    </main>
+  </div>
+  <script>
+    const menu = document.querySelector(".mobile-tools details");
+    menu.addEventListener("click", e => {
+      if (e.target.closest("a")) menu.open = false;
+    });
+    menu.addEventListener("keydown", e => {
+      if (e.key === "Escape") {
+        menu.open = false;
+        menu.querySelector("summary").focus();
+      }
+    });
+  </script>
+</body>
+</html>

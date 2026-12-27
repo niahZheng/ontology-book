@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <meta name="description" content="怎样构建本体：供应链笔记 · 供应链教学笔记">
+  <title>第 15 篇　用形状约束检查：度量缺了所属过程会怎样 · 怎样构建本体：供应链笔记</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#content">跳到正文</a>
+  <div class="layout">
+    <nav aria-label="笔记目录" class="sidebar"><a class="nav-home" href="index.html">怎样构建本体：供应链笔记<span>供应链教学笔记</span></a>
+<div class="nav-group">开篇</div>
+<a href="目录.html">目录</a>
+<a href="00-怎么用这些笔记.html">怎么用这些笔记</a>
+<div class="nav-group">第一组　先决定建什么</div>
+<a href="01-这个月销量多少.html">1　这个月销量多少</a>
+<a href="02-先写下必须能回答的问题.html">2　先写下必须能回答的问题</a>
+<a href="03-什么时候值得建本体.html">3　什么时候值得建本体</a>
+<div class="nav-group">第二组　找出领域里的东西</div>
+<a href="04-业务对象.html">4　业务对象</a>
+<a href="05-业务过程.html">5　业务过程</a>
+<a href="06-度量不能合成一个销量.html">6　度量不能合成一个销量</a>
+<a href="07-名称和身份.html">7　名称和身份</a>
+<div class="nav-group">第三组　把约定写下来</div>
+<a href="08-类和个体.html">8　类和个体</a>
+<a href="09-关系与分组.html">9　关系与分组</a>
+<a href="10-三口径.html">10　三口径</a>
+<a href="11-分开查.html">11　分开查</a>
+<a href="22-层级关系.html">22　层级关系</a>
+<div class="nav-group">第四组　写成能检查的文件</div>
+<a href="12-三元组.html">12　三元组</a>
+<a href="13-用Turtle写本体.html">13　用 Turtle 写本体</a>
+<a href="14-定义标准名和别名.html">14　定义、标准名和别名</a>
+<a href="15-形状约束.html" aria-current="page">15　形状约束</a>
+<div class="nav-group">第五组　接到数据上</div>
+<a href="16-标准名对到取数成员.html">16　标准名对到取数成员</a>
+<a href="17-别名收成标准名.html">17　别名收成标准名</a>
+<a href="18-三层对不上先查哪一层.html">18　三层对不上先查哪一层</a>
+<div class="nav-group">第六组　验收与交接</div>
+<a href="19-用问题检验本体.html">19　用问题检验本体</a>
+<a href="20-新增一个度量.html">20　新增一个度量</a>
+<a href="21-改口径与交接.html">21　改口径与交接</a>
+<div class="nav-group">附录</div>
+<a href="附录-练习参考.html">练习参考</a>
+<a href="附录-构建检查清单.html">构建检查清单</a>
+<a href="例子/说明.html">教学例子</a></nav>
+    <div class="mobile-tools">
+      <details>
+        <summary>目录</summary>
+        <nav class="sidebar" aria-label="笔记目录"><a class="nav-home" href="index.html">怎样构建本体：供应链笔记<span>供应链教学笔记</span></a>
+<div class="nav-group">开篇</div>
+<a href="目录.html">目录</a>
+<a href="00-怎么用这些笔记.html">怎么用这些笔记</a>
+<div class="nav-group">第一组　先决定建什么</div>
+<a href="01-这个月销量多少.html">1　这个月销量多少</a>
+<a href="02-先写下必须能回答的问题.html">2　先写下必须能回答的问题</a>
+<a href="03-什么时候值得建本体.html">3　什么时候值得建本体</a>
+<div class="nav-group">第二组　找出领域里的东西</div>
+<a href="04-业务对象.html">4　业务对象</a>
+<a href="05-业务过程.html">5　业务过程</a>
+<a href="06-度量不能合成一个销量.html">6　度量不能合成一个销量</a>
+<a href="07-名称和身份.html">7　名称和身份</a>
+<div class="nav-group">第三组　把约定写下来</div>
+<a href="08-类和个体.html">8　类和个体</a>
+<a href="09-关系与分组.html">9　关系与分组</a>
+<a href="10-三口径.html">10　三口径</a>
+<a href="11-分开查.html">11　分开查</a>
+<a href="22-层级关系.html">22　层级关系</a>
+<div class="nav-group">第四组　写成能检查的文件</div>
+<a href="12-三元组.html">12　三元组</a>
+<a href="13-用Turtle写本体.html">13　用 Turtle 写本体</a>
+<a href="14-定义标准名和别名.html">14　定义、标准名和别名</a>
+<a href="15-形状约束.html" aria-current="page">15　形状约束</a>
+<div class="nav-group">第五组　接到数据上</div>
+<a href="16-标准名对到取数成员.html">16　标准名对到取数成员</a>
+<a href="17-别名收成标准名.html">17　别名收成标准名</a>
+<a href="18-三层对不上先查哪一层.html">18　三层对不上先查哪一层</a>
+<div class="nav-group">第六组　验收与交接</div>
+<a href="19-用问题检验本体.html">19　用问题检验本体</a>
+<a href="20-新增一个度量.html">20　新增一个度量</a>
+<a href="21-改口径与交接.html">21　改口径与交接</a>
+<div class="nav-group">附录</div>
+<a href="附录-练习参考.html">练习参考</a>
+<a href="附录-构建检查清单.html">构建检查清单</a>
+<a href="例子/说明.html">教学例子</a></nav>
+      </details>
+      <a href="index.html">笔记首页</a>
+    </div>
+    <main id="content"><article><h1 id="15">第 15 篇　用形状约束检查：度量缺了所属过程会怎样</h1>
+<h2 id="_1">这篇要会什么</h2>
+<p>能读懂度量的形状约束，并在一个度量缺少所属过程或可分组对象时，指出它违反了哪一条。</p>
+<h2 id="_2">供应链里的一个场面</h2>
+<p>本体写完以后，还要有一份检查规则。教学用的形状约束在 <a href="例子/ontology.shapes.ttl.html"><code>例子/ontology.shapes.ttl</code></a>。</p>
+<p>它对每个度量提出两条最低要求：</p>
+<ol>
+<li>必须恰好有一个所属过程。</li>
+<li>至少有一个可分组对象。</li>
+</ol>
+<p>对应的报错句子是：</p>
+<ul>
+<li>每个度量都要归属一个业务过程</li>
+<li>每个度量都要写明能按什么业务对象分组，例如月份、基地、客户</li>
+</ul>
+<p>假设有人新增了“退货数量”，只写了名字和定义，没有写 <code>:measuredIn</code>，也没有写 <code>:alignOn</code>。形状检查应失败。因为这个度量还不能回答：它属于交付还是别的过程，以及能不能按客户看。</p>
+<p>分开查也有形状约束：先查、再查必须是已登记的度量，桥维必须是业务对象，模式只能是约定的那几种。</p>
+<p>形状约束检查的是“写全了没有、类型对不对”。它还不能代替业务判断。一个度量即使写了所属过程，口径定义仍可能是错的。所以先过形状检查，再用第 2 篇写下的问题去验收。</p>
+<h2 id="_3">动手步骤</h2>
+<ol>
+<li>打开教学形状约束，读出度量的两条要求。</li>
+<li>在纸上写一个不合格的度量：只有名字，没有所属过程。</li>
+<li>对照报错句子，写出它违反了哪一条。</li>
+<li>再补上所属过程，仍不写可分组对象，看还会违反哪一条。</li>
+<li>最后补上 <code>:alignOn :月份, :客户</code>，确认两条都满足。</li>
+<li>打开教学本体，抽查实际销量是否已经满足这两条。</li>
+</ol>
+<h2 id="_4">小练习</h2>
+<ol>
+<li>一个度量写了两个所属过程，违反的是“至少一个”还是“恰好一个”？</li>
+<li>分开查的桥维写成了实际销量。为什么不合格？</li>
+<li>形状检查通过了，是否就能保证“销量”不会被理解成三个口径中的任意一个？还缺哪一步？</li>
+</ol>
+<p>下一篇把标准名接到取数成员上。本体说清概念以后，还要知道这个概念到哪里取数。</p>
+<p><a href="14-定义标准名和别名.html">第 14 篇</a> · <a href="目录.html">目录</a> · <a href="16-标准名对到取数成员.html">第 16 篇</a></p></article>
+      <footer>袁梦伟、马金龙 · 广州启明致远 · 教学设定，不代表真实经营数据</footer>
+    </main>
+  </div>
+  <script>
+    const menu = document.querySelector(".mobile-tools details");
+    menu.addEventListener("click", e => {
+      if (e.target.closest("a")) menu.open = false;
+    });
+    menu.addEventListener("keydown", e => {
+      if (e.key === "Escape") {
+        menu.open = false;
+        menu.querySelector("summary").focus();
+      }
+    });
+  </script>
+</body>
+</html>

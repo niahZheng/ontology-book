@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <meta name="description" content="怎样构建本体：供应链笔记 · 供应链教学笔记">
+  <title>第 5 篇　业务过程：交付、计划、生产、稼动、预测 · 怎样构建本体：供应链笔记</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#content">跳到正文</a>
+  <div class="layout">
+    <nav aria-label="笔记目录" class="sidebar"><a class="nav-home" href="index.html">怎样构建本体：供应链笔记<span>供应链教学笔记</span></a>
+<div class="nav-group">开篇</div>
+<a href="目录.html">目录</a>
+<a href="00-怎么用这些笔记.html">怎么用这些笔记</a>
+<div class="nav-group">第一组　先决定建什么</div>
+<a href="01-这个月销量多少.html">1　这个月销量多少</a>
+<a href="02-先写下必须能回答的问题.html">2　先写下必须能回答的问题</a>
+<a href="03-什么时候值得建本体.html">3　什么时候值得建本体</a>
+<div class="nav-group">第二组　找出领域里的东西</div>
+<a href="04-业务对象.html">4　业务对象</a>
+<a href="05-业务过程.html" aria-current="page">5　业务过程</a>
+<a href="06-度量不能合成一个销量.html">6　度量不能合成一个销量</a>
+<a href="07-名称和身份.html">7　名称和身份</a>
+<div class="nav-group">第三组　把约定写下来</div>
+<a href="08-类和个体.html">8　类和个体</a>
+<a href="09-关系与分组.html">9　关系与分组</a>
+<a href="10-三口径.html">10　三口径</a>
+<a href="11-分开查.html">11　分开查</a>
+<a href="22-层级关系.html">22　层级关系</a>
+<div class="nav-group">第四组　写成能检查的文件</div>
+<a href="12-三元组.html">12　三元组</a>
+<a href="13-用Turtle写本体.html">13　用 Turtle 写本体</a>
+<a href="14-定义标准名和别名.html">14　定义、标准名和别名</a>
+<a href="15-形状约束.html">15　形状约束</a>
+<div class="nav-group">第五组　接到数据上</div>
+<a href="16-标准名对到取数成员.html">16　标准名对到取数成员</a>
+<a href="17-别名收成标准名.html">17　别名收成标准名</a>
+<a href="18-三层对不上先查哪一层.html">18　三层对不上先查哪一层</a>
+<div class="nav-group">第六组　验收与交接</div>
+<a href="19-用问题检验本体.html">19　用问题检验本体</a>
+<a href="20-新增一个度量.html">20　新增一个度量</a>
+<a href="21-改口径与交接.html">21　改口径与交接</a>
+<div class="nav-group">附录</div>
+<a href="附录-练习参考.html">练习参考</a>
+<a href="附录-构建检查清单.html">构建检查清单</a>
+<a href="例子/说明.html">教学例子</a></nav>
+    <div class="mobile-tools">
+      <details>
+        <summary>目录</summary>
+        <nav class="sidebar" aria-label="笔记目录"><a class="nav-home" href="index.html">怎样构建本体：供应链笔记<span>供应链教学笔记</span></a>
+<div class="nav-group">开篇</div>
+<a href="目录.html">目录</a>
+<a href="00-怎么用这些笔记.html">怎么用这些笔记</a>
+<div class="nav-group">第一组　先决定建什么</div>
+<a href="01-这个月销量多少.html">1　这个月销量多少</a>
+<a href="02-先写下必须能回答的问题.html">2　先写下必须能回答的问题</a>
+<a href="03-什么时候值得建本体.html">3　什么时候值得建本体</a>
+<div class="nav-group">第二组　找出领域里的东西</div>
+<a href="04-业务对象.html">4　业务对象</a>
+<a href="05-业务过程.html" aria-current="page">5　业务过程</a>
+<a href="06-度量不能合成一个销量.html">6　度量不能合成一个销量</a>
+<a href="07-名称和身份.html">7　名称和身份</a>
+<div class="nav-group">第三组　把约定写下来</div>
+<a href="08-类和个体.html">8　类和个体</a>
+<a href="09-关系与分组.html">9　关系与分组</a>
+<a href="10-三口径.html">10　三口径</a>
+<a href="11-分开查.html">11　分开查</a>
+<a href="22-层级关系.html">22　层级关系</a>
+<div class="nav-group">第四组　写成能检查的文件</div>
+<a href="12-三元组.html">12　三元组</a>
+<a href="13-用Turtle写本体.html">13　用 Turtle 写本体</a>
+<a href="14-定义标准名和别名.html">14　定义、标准名和别名</a>
+<a href="15-形状约束.html">15　形状约束</a>
+<div class="nav-group">第五组　接到数据上</div>
+<a href="16-标准名对到取数成员.html">16　标准名对到取数成员</a>
+<a href="17-别名收成标准名.html">17　别名收成标准名</a>
+<a href="18-三层对不上先查哪一层.html">18　三层对不上先查哪一层</a>
+<div class="nav-group">第六组　验收与交接</div>
+<a href="19-用问题检验本体.html">19　用问题检验本体</a>
+<a href="20-新增一个度量.html">20　新增一个度量</a>
+<a href="21-改口径与交接.html">21　改口径与交接</a>
+<div class="nav-group">附录</div>
+<a href="附录-练习参考.html">练习参考</a>
+<a href="附录-构建检查清单.html">构建检查清单</a>
+<a href="例子/说明.html">教学例子</a></nav>
+      </details>
+      <a href="index.html">笔记首页</a>
+    </div>
+    <main id="content"><article><h1 id="5">第 5 篇　业务过程：交付、计划、生产、稼动、预测</h1>
+<h2 id="_1">这篇要会什么</h2>
+<p>能把一个度量放回它所属的业务过程，并说出这个过程通常会碰到哪些业务对象。</p>
+<h2 id="_2">供应链里的一个场面</h2>
+<p>实际销量、出货数量、开票销量，都发生在货交给客户这件事上。教学本体把这件事叫<strong>交付</strong>。</p>
+<p>同一家工厂里，还有另外几件不能混在一起的事：</p>
+<table>
+<thead>
+<tr>
+<th>业务过程</th>
+<th>它管的是哪一类事</th>
+<th>常见度量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>交付</td>
+<td>销量、出货、开票及其达成</td>
+<td>实际销量、出货数量、开票销量</td>
+</tr>
+<tr>
+<td>计划</td>
+<td>出货计划、PO、供应计划</td>
+<td>出货计划数量、供应计划小片数量</td>
+</tr>
+<tr>
+<td>生产</td>
+<td>制造投入和产出</td>
+<td>实际生产投入、实际生产产出</td>
+</tr>
+<tr>
+<td>稼动</td>
+<td>基地和 Site 的稼动</td>
+<td>实际稼动率</td>
+</tr>
+<tr>
+<td>预测</td>
+<td>需求、销售预测及准确率</td>
+<td>客户预测数量、销售预测数量</td>
+</tr>
+</tbody>
+</table>
+<p>为什么要先认过程？因为同是一个“数量”，放在交付里和放在生产里，问的不是同一件事。实际销量不能拿来回答“工厂投了多少料”。实际生产投入也不能拿来回答“客户买走了多少”。</p>
+<p>每个过程还会碰到自己的对象。交付常按月份、客户、料号来看。生产常按月份、工厂、料号来看。稼动常按月份、基地、Site 来看。对象找错了，分组也会跟着错。</p>
+<h2 id="_3">动手步骤</h2>
+<ol>
+<li>把第 1 篇的三个度量都归到交付。写下理由：它们都在回答货怎样交给客户。</li>
+<li>再写两个度量：实际生产投入、客户预测数量。分别归到生产和预测。</li>
+<li>给交付列出你会用来分组的对象：月份、客户、料号。</li>
+<li>给生产列出你会用来分组的对象：月份、工厂、料号。</li>
+<li>打开教学本体，核对 <code>:实际销量</code> 的 <code>:measuredIn</code> 是不是 <code>:交付</code>，<code>:实际生产投入</code> 的 <code>:measuredIn</code> 是不是 <code>:生产</code>。</li>
+</ol>
+<h2 id="_4">小练习</h2>
+<ol>
+<li>有人把实际销量归到生产过程。用一句业务话说明为什么不行。</li>
+<li>稼动率为什么通常不按客户分组？稼动过程登记的是哪一类对象？</li>
+<li>客户预测数量属于预测，实际销量属于交付。如果有人问“预测和实际差多少”，为什么不能假装它们是同一个过程里的同一个度量？</li>
+</ol>
+<p>下一篇专门处理度量。三个销量口径为什么必须分开登记，不能合成一个“销量”。</p>
+<p><a href="04-业务对象.html">第 4 篇</a> · <a href="目录.html">目录</a> · <a href="06-度量不能合成一个销量.html">第 6 篇</a></p></article>
+      <footer>袁梦伟、马金龙 · 广州启明致远 · 教学设定，不代表真实经营数据</footer>
+    </main>
+  </div>
+  <script>
+    const menu = document.querySelector(".mobile-tools details");
+    menu.addEventListener("click", e => {
+      if (e.target.closest("a")) menu.open = false;
+    });
+    menu.addEventListener("keydown", e => {
+      if (e.key === "Escape") {
+        menu.open = false;
+        menu.querySelector("summary").focus();
+      }
+    });
+  </script>
+</body>
+</html>

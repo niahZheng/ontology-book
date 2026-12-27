@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <meta name="description" content="怎样构建本体：供应链笔记 · 供应链教学笔记">
+  <title>练习参考 · 怎样构建本体：供应链笔记</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#content">跳到正文</a>
+  <div class="layout">
+    <nav aria-label="笔记目录" class="sidebar"><a class="nav-home" href="index.html">怎样构建本体：供应链笔记<span>供应链教学笔记</span></a>
+<div class="nav-group">开篇</div>
+<a href="目录.html">目录</a>
+<a href="00-怎么用这些笔记.html">怎么用这些笔记</a>
+<div class="nav-group">第一组　先决定建什么</div>
+<a href="01-这个月销量多少.html">1　这个月销量多少</a>
+<a href="02-先写下必须能回答的问题.html">2　先写下必须能回答的问题</a>
+<a href="03-什么时候值得建本体.html">3　什么时候值得建本体</a>
+<div class="nav-group">第二组　找出领域里的东西</div>
+<a href="04-业务对象.html">4　业务对象</a>
+<a href="05-业务过程.html">5　业务过程</a>
+<a href="06-度量不能合成一个销量.html">6　度量不能合成一个销量</a>
+<a href="07-名称和身份.html">7　名称和身份</a>
+<div class="nav-group">第三组　把约定写下来</div>
+<a href="08-类和个体.html">8　类和个体</a>
+<a href="09-关系与分组.html">9　关系与分组</a>
+<a href="10-三口径.html">10　三口径</a>
+<a href="11-分开查.html">11　分开查</a>
+<a href="22-层级关系.html">22　层级关系</a>
+<div class="nav-group">第四组　写成能检查的文件</div>
+<a href="12-三元组.html">12　三元组</a>
+<a href="13-用Turtle写本体.html">13　用 Turtle 写本体</a>
+<a href="14-定义标准名和别名.html">14　定义、标准名和别名</a>
+<a href="15-形状约束.html">15　形状约束</a>
+<div class="nav-group">第五组　接到数据上</div>
+<a href="16-标准名对到取数成员.html">16　标准名对到取数成员</a>
+<a href="17-别名收成标准名.html">17　别名收成标准名</a>
+<a href="18-三层对不上先查哪一层.html">18　三层对不上先查哪一层</a>
+<div class="nav-group">第六组　验收与交接</div>
+<a href="19-用问题检验本体.html">19　用问题检验本体</a>
+<a href="20-新增一个度量.html">20　新增一个度量</a>
+<a href="21-改口径与交接.html">21　改口径与交接</a>
+<div class="nav-group">附录</div>
+<a href="附录-练习参考.html" aria-current="page">练习参考</a>
+<a href="附录-构建检查清单.html">构建检查清单</a>
+<a href="例子/说明.html">教学例子</a></nav>
+    <div class="mobile-tools">
+      <details>
+        <summary>目录</summary>
+        <nav class="sidebar" aria-label="笔记目录"><a class="nav-home" href="index.html">怎样构建本体：供应链笔记<span>供应链教学笔记</span></a>
+<div class="nav-group">开篇</div>
+<a href="目录.html">目录</a>
+<a href="00-怎么用这些笔记.html">怎么用这些笔记</a>
+<div class="nav-group">第一组　先决定建什么</div>
+<a href="01-这个月销量多少.html">1　这个月销量多少</a>
+<a href="02-先写下必须能回答的问题.html">2　先写下必须能回答的问题</a>
+<a href="03-什么时候值得建本体.html">3　什么时候值得建本体</a>
+<div class="nav-group">第二组　找出领域里的东西</div>
+<a href="04-业务对象.html">4　业务对象</a>
+<a href="05-业务过程.html">5　业务过程</a>
+<a href="06-度量不能合成一个销量.html">6　度量不能合成一个销量</a>
+<a href="07-名称和身份.html">7　名称和身份</a>
+<div class="nav-group">第三组　把约定写下来</div>
+<a href="08-类和个体.html">8　类和个体</a>
+<a href="09-关系与分组.html">9　关系与分组</a>
+<a href="10-三口径.html">10　三口径</a>
+<a href="11-分开查.html">11　分开查</a>
+<a href="22-层级关系.html">22　层级关系</a>
+<div class="nav-group">第四组　写成能检查的文件</div>
+<a href="12-三元组.html">12　三元组</a>
+<a href="13-用Turtle写本体.html">13　用 Turtle 写本体</a>
+<a href="14-定义标准名和别名.html">14　定义、标准名和别名</a>
+<a href="15-形状约束.html">15　形状约束</a>
+<div class="nav-group">第五组　接到数据上</div>
+<a href="16-标准名对到取数成员.html">16　标准名对到取数成员</a>
+<a href="17-别名收成标准名.html">17　别名收成标准名</a>
+<a href="18-三层对不上先查哪一层.html">18　三层对不上先查哪一层</a>
+<div class="nav-group">第六组　验收与交接</div>
+<a href="19-用问题检验本体.html">19　用问题检验本体</a>
+<a href="20-新增一个度量.html">20　新增一个度量</a>
+<a href="21-改口径与交接.html">21　改口径与交接</a>
+<div class="nav-group">附录</div>
+<a href="附录-练习参考.html" aria-current="page">练习参考</a>
+<a href="附录-构建检查清单.html">构建检查清单</a>
+<a href="例子/说明.html">教学例子</a></nav>
+      </details>
+      <a href="index.html">笔记首页</a>
+    </div>
+    <main id="content"><article><h1 id="_1">练习参考</h1>
+<p>先自己做，再来对。答案只覆盖各篇小练习，不替代动手步骤。</p>
+<h2 id="1">第 1 篇</h2>
+<ol>
+<li>缺的标准名是出货数量。拿 1100 去对销售确认记录，对不上，因为销售确认记录是 1200。</li>
+<li>不能。还要看出货以后这些货有没有退回、取消或改期。现在只知道两个口径的三月数量不同。</li>
+<li>三个数记的是三件不同的事，不能加总成一个“总销量”。</li>
+</ol>
+<h2 id="2">第 2 篇</h2>
+<ol>
+<li>示例：2026 年 3 月甲客户 P-100 的出货数量是多少片？答案来自出货记录，不得用实际销量代替。</li>
+<li>“支持销量分析”没有口径、时间、对象和答案形式，别人无法独立核对。</li>
+<li>应说明销售确认记录未送到，实际销量暂时无法判断。不能先交出货数量。</li>
+</ol>
+<h2 id="3">第 3 篇</h2>
+<ol>
+<li>不必先建本体。一个人、一种用法，先把对照表写对即可。</li>
+<li>最容易在用户只说“销量”时擅自挑一个口径。</li>
+<li>概念本身如果已经分开，缺的是概念和字段之间的对照。</li>
+</ol>
+<h2 id="4">第 4 篇</h2>
+<ol>
+<li>按名称看，会把同名客户合成一个。按客户看，应按客户编码分开。</li>
+<li>不是同一个对象。一个基地可以有多个工厂，按基地汇总和按工厂汇总，行会不同。</li>
+<li>同名不同料的产品会混在一起。</li>
+</ol>
+<h2 id="5">第 5 篇</h2>
+<ol>
+<li>实际销量回答的是货怎样交给客户，不是工厂投入产出。</li>
+<li>稼动登记的是基地和 Site 的稼动，通常不按客户看。</li>
+<li>一个是预测，一个是交付后的实际结果。合成一个度量，就看不出差在预测还是差在交付。</li>
+</ol>
+<h2 id="6">第 6 篇</h2>
+<ol>
+<li>应计入实际销量，不应计入出货数量。</li>
+<li>因为“销量”可能指三个口径。它适合拿来澄清，不适合直接当标准名。</li>
+<li>不能。缺的是口径，不是少做了一次加法。</li>
+</ol>
+<h2 id="7">第 7 篇</h2>
+<ol>
+<li>同一批货可能被拆成料号一行、Product ID 一行。</li>
+<li>先收到尺寸。这里的 <code>315</code> 是尺寸编码片段。</li>
+<li>名称会变，编码才用来认定还是同一个客户。</li>
+</ol>
+<h2 id="8">第 8 篇</h2>
+<ol>
+<li>尺寸类。</li>
+<li>前一种把每一笔数量都建成个体，后一种把口径本身建成度量个体。本笔记先采用后一种，因为问数先要认定口径。</li>
+<li>甲客户是客户类的成员。教学本体里的“客户”是业务对象个体。</li>
+<li>应使用 <code>:A工厂</code>。<code>:Factory</code> 是类，<code>:工厂</code> 是问数用的维度，只有 <code>:A工厂</code> 才是这一座具体工厂。</li>
+</ol>
+<h2 id="9">第 9 篇</h2>
+<ol>
+<li>应说明当前模型没有规定实际销量可以按工厂分组，不能直接这样查。</li>
+<li>属于生产，可以按工厂分组。</li>
+<li>不通。所属过程是从度量指向过程。</li>
+</ol>
+<h2 id="10">第 10 篇</h2>
+<ol>
+<li>大板 G8.5 是折算后的口径，不能把大板数直接改个名字。</li>
+<li>两件都要确认。先确认是实际销量，再确认单位。</li>
+<li>一种是一个标准名下挂三列，一种是不同单位分成不同标准名。混用却不说明，取数时会对错列。</li>
+</ol>
+<h2 id="11">第 11 篇</h2>
+<ol>
+<li>不能。缺的是实际销量按客户分组这条关系。</li>
+<li>预测和实际是两个度量，加在一起就既不是预测，也不是实际。</li>
+<li>投入和产出发生在工厂，生产过程按工厂看。</li>
+</ol>
+<h2 id="12">第 12 篇</h2>
+<ol>
+<li>主语是 SBU，谓语是属于，宾语是 BU。</li>
+<li>主语是 A工厂，谓语是位于，宾语是广州基地。写反了是方向错了。</li>
+<li>没有谓语，就不知道这两个名字是什么关系。</li>
+</ol>
+<h2 id="13">第 13 篇</h2>
+<ol>
+<li>个体。</li>
+<li>一个说明它是度量，一个说明它是可单独登记的具名个体。</li>
+<li>名称是客户的属性，不应再建成一个可分组的业务对象。</li>
+</ol>
+<h2 id="14">第 14 篇</h2>
+<ol>
+<li>它没有说出计入条件，别人无法判断一个数算不算进出货数量。</li>
+<li>应登记成实际销量的别名。教学别名表就是这样收的。</li>
+<li>标准名对不上，交换表找不到这个概念。</li>
+</ol>
+<h2 id="15">第 15 篇</h2>
+<ol>
+<li>违反“恰好一个”。</li>
+<li>桥维必须是业务对象，实际销量是度量。</li>
+<li>不能。还要用能力问题检查“销量”会不会被擅自收口。</li>
+</ol>
+<h2 id="16">第 16 篇</h2>
+<ol>
+<li><code>total_sales_sht</code>。</li>
+<li>教学例子里开票销量没有发布 G8.5。</li>
+<li>对不上。应把交换表改成标准名“出货数量”。</li>
+</ol>
+<h2 id="17">第 17 篇</h2>
+<ol>
+<li>“出货”已经唯一指向出货数量。“销量”指向三个口径。</li>
+<li>能。标准名已经唯一。</li>
+<li>财务问开票时，可能被收成实际销量。</li>
+</ol>
+<h2 id="18">第 18 篇</h2>
+<ol>
+<li>不能。形状检查不管“销量”有没有被擅自收口。</li>
+<li>错在对照或取数成员指错。概念层的名字可能仍是对的。</li>
+<li>三层靠同一个标准名对接。改一个字，另外两层就会找不到它。</li>
+</ol>
+<h2 id="19">第 19 篇</h2>
+<ol>
+<li>最可能是口径错了，把出货数量当成了实际销量。</li>
+<li>因为 Q4 用的是人最常说的那句含糊问话。</li>
+<li>失败的是“缺了某种单位就报缺，不得顶替”。</li>
+</ol>
+<h2 id="20">第 20 篇</h2>
+<ol>
+<li>没有成员，就还不能把标准名接到取数上。</li>
+<li>形状检查会先失败。</li>
+<li>在指称层失败，交换表找不到退货数量。</li>
+</ol>
+<h2 id="21">第 21 篇</h2>
+<ol>
+<li>已废弃但仍可查询时，还能取出旧数，但要提示改用新标准名。已停用则应拒绝查询。</li>
+<li>因为实际销量不是开票口径。停用后改用它，等于换了一个问题来回答。</li>
+<li>用原来的验收题再问一次。如果仍返回旧口径的数，就说明只改了标题。</li>
+</ol>
+<h2 id="22">第 22 篇</h2>
+<ol>
+<li>因为 SBU 不是一种 BU。写成子类，就会推出每个 SBU 都是一个 BU。</li>
+<li>不能代替。Cube 的层级只排列取数字段，方便一层层看。<code>:partOf</code> 才说明 SBU 属于 BU。</li>
+<li>它读的是本体里的关系，例如 <code>:locatedIn</code>、<code>:locationOf</code>。程序据此得到“基地 → Site、工厂”。</li>
+<li>写成 <code>:ofModel</code>。料号属于某个机型，料号并不是一种机型。</li>
+<li><code>:Factory</code> 是类，<code>:工厂</code> 是问数维度，<code>:A工厂</code> 是具体工厂。应写 <code>:A工厂 :locatedIn :广州基地</code>。</li>
+</ol>
+<p><a href="目录.html">目录</a> · <a href="附录-构建检查清单.html">构建检查清单</a></p></article>
+      <footer>袁梦伟、马金龙 · 广州启明致远 · 教学设定，不代表真实经营数据</footer>
+    </main>
+  </div>
+  <script>
+    const menu = document.querySelector(".mobile-tools details");
+    menu.addEventListener("click", e => {
+      if (e.target.closest("a")) menu.open = false;
+    });
+    menu.addEventListener("keydown", e => {
+      if (e.key === "Escape") {
+        menu.open = false;
+        menu.querySelector("summary").focus();
+      }
+    });
+  </script>
+</body>
+</html>

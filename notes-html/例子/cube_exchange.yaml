@@ -1,0 +1,42 @@
+# 教学用交换表。标准名对到取数成员。
+# 未登记的标准名应显式报错，不能悄悄改用别的成员。
+
+view: sales_achievement
+time_dimension: month
+triple_units: [pcs, sht, g85]
+unit_labels:
+  pcs: "片"
+  sht: "大板"
+  g85: "大板G8.5"
+
+measures:
+  实际销量:
+    pcs: total_sales_pcs
+    sht: total_sales_sht
+    g85: total_sales_g85
+  出货数量:
+    pcs: total_ship_pcs
+    sht: total_ship_sht
+    g85: total_ship_g85
+  开票销量:
+    pcs: total_invoice_pcs
+    sht: total_invoice_sht
+  客户预测数量:
+    pcs: cust_forecast.total_cust_fcst_pcs
+  实际生产投入:
+    pcs: mfg_array_in_v.total_array_input_pcs
+    sht: mfg_array_in_v.total_array_input_gls
+  实际生产产出:
+    pcs: mfg_array_out_v.total_array_output_pcs
+    sht: mfg_array_out_v.total_array_output_gls
+
+dimensions:
+  月份: month
+  BU: bu_code
+  客户: customer_code
+  料号: product_code
+  Product ID: product_code
+  尺寸: product_size
+  工厂: factory
+  基地: site_base_code
+  Site: site_code
